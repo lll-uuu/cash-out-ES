@@ -4877,5 +4877,30 @@
    "-vox": 38
   },
   "newAnomalies": []
+ },
+ {
+  "id": "2026-11-28T19Z",
+  "ts": 1795892460,
+  "prices": {
+   "psoe": 0.275,
+   "pp": 0.73,
+   "vox": 0.0055
+  },
+  "wallets": {
+   "psoe": 108,
+   "-psoe": 101,
+   "pp": 205,
+   "-pp": 74,
+   "vox": 12,
+   "-vox": 39
+  },
+  "newAnomalies": [
+   {
+    "kind": "whale",
+    "wallet": "0x072afc0a066adc5b75c989de372adb952268cee6",
+    "usd": 16222.33,
+    "note": "$16,222 bet on PP within an hour"
+   }
+  ]
  }
 ]
