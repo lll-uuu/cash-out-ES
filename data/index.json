@@ -4963,5 +4963,30 @@
    "-vox": 39
   },
   "newAnomalies": []
+ },
+ {
+  "id": "2026-11-28T23Z",
+  "ts": 1795906860,
+  "prices": {
+   "psoe": 0.265,
+   "pp": 0.735,
+   "vox": 0.0075
+  },
+  "wallets": {
+   "psoe": 121,
+   "-psoe": 106,
+   "pp": 234,
+   "-pp": 78,
+   "vox": 15,
+   "-vox": 38
+  },
+  "newAnomalies": [
+   {
+    "kind": "whale",
+    "wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
+    "usd": 11100,
+    "note": "$11,100 bet against PSOE within an hour"
+   }
+  ]
  }
 ]
