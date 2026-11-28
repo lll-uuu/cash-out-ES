@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 28 nov, 19:02 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 28 nov, 19:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 2.724.221 apostados por 3851 billeteras en 24913 apuestas, desde el 26 jun, 23:15.
+US$ 2.724.222 apostados por 3851 billeteras en 24914 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 86,5% | US$ 673.682 | US$ 303.968 |
-| Pedro Sánchez | 12,7% | US$ 263.507 | US$ 616.428 |
+| Alberto Núñez Feijóo | 86,5% | US$ 673.682 | US$ 303.969 |
+| Pedro Sánchez | 12,8% | US$ 263.507 | US$ 616.428 |
 | Santiago Abascal (ultra) | 0,3% | US$ 29.336 | US$ 368.374 |
 | Carlos Cuerpo | 0,1% | US$ 12.223 | US$ 179.294 |
 | Isabel Díaz Ayuso | 0,1% | US$ 14.865 | US$ 123.182 |
@@ -132,7 +132,7 @@ US$ 16.914 apostados por 193 billeteras en 804 apuestas, desde el 22 oct, 10:34.
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | <56 | 34,5% | US$ 2.985 | US$ 3.429 |
-| 56-60 | 28,5% | US$ 1.163 | US$ 2.129 |
+| 56-60 | 28% | US$ 1.163 | US$ 2.129 |
 | 61-65 | 22% | US$ 361 | US$ 1.739 |
 | 66-70 (ultra) | 4% | US$ 456 | US$ 1.519 |
 | 71-75 (ultra) | 4,7% | US$ 145 | US$ 1.370 |
@@ -190,7 +190,7 @@ US$ 47.468 apostados por 162 billeteras en 1503 apuestas, desde el 18 nov, 03:58
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 86,5% | US$ 5.641 | US$ 807 |
+| Alberto Núñez Feijóo | 86% | US$ 5.641 | US$ 807 |
 | Ester Muñoz | 0,1% | US$ 47 | US$ 2.746 |
 | Miguel Tellado | 0,1% | US$ 56 | US$ 2.602 |
 | María Jesús Montero | 0,1% | US$ 55 | US$ 2.544 |
