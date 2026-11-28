@@ -1,19 +1,19 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 28 nov, 23:02 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 28 nov, 23:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 2.781.670 apostados por 3986 billeteras en 25735 apuestas, desde el 26 jun, 23:15.
+US$ 2.781.938 apostados por 3987 billeteras en 25742 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 86,5% | US$ 687.402 | US$ 313.653 |
-| Pedro Sánchez | 13,5% | US$ 271.210 | US$ 621.344 |
-| Santiago Abascal (ultra) | 0,2% | US$ 29.378 | US$ 379.230 |
-| Carlos Cuerpo | 0,2% | US$ 12.256 | US$ 189.779 |
+| Alberto Núñez Feijóo | 87,5% | US$ 687.402 | US$ 313.662 |
+| Pedro Sánchez | 13% | US$ 271.224 | US$ 621.568 |
+| Santiago Abascal (ultra) | 0,2% | US$ 29.378 | US$ 379.240 |
+| Carlos Cuerpo | 0,2% | US$ 12.256 | US$ 189.788 |
 | Isabel Díaz Ayuso | 0,1% | US$ 14.866 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.018 | US$ 35.298 |
 | María Jesús Montero | 0,1% | US$ 160 | US$ 9.998 |
@@ -190,7 +190,7 @@ US$ 47.519 apostados por 163 billeteras en 1506 apuestas, desde el 18 nov, 03:58
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 88,5% | US$ 5.686 | US$ 807 |
+| Alberto Núñez Feijóo | 88% | US$ 5.686 | US$ 807 |
 | Ester Muñoz | 0,1% | US$ 47 | US$ 2.746 |
 | Miguel Tellado | 0,1% | US$ 56 | US$ 2.602 |
 | María Jesús Montero | 0,1% | US$ 55 | US$ 2.544 |
