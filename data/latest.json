@@ -1,8 +1,8 @@
 {
  "v": 2,
  "id": "2026-11-28T18Z",
- "ts": 1795888860,
- "at": "2026-11-28T18:01:00.000Z",
+ "ts": 1795888977,
+ "at": "2026-11-28T18:02:57.000Z",
  "final": false,
  "event": {
   "slug": "spain-general-election-winner",
@@ -22,7 +22,7 @@
   {
    "key": "pp",
    "label": "PP",
-   "price": 0.73,
+   "price": 0.725,
    "conditionId": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
    "closed": false
   },
@@ -36,18 +36,10 @@
  ],
  "prices": {
   "psoe": 0.275,
-  "pp": 0.73,
+  "pp": 0.725,
   "vox": 0.004
  },
  "priceHistory": [
-  [
-   498834,
-   {
-    "psoe": 0.255,
-    "pp": 0.735,
-    "vox": 0.006
-   }
-  ],
   [
    498835,
    {
@@ -236,7 +228,7 @@
    498858,
    {
     "psoe": 0.275,
-    "pp": 0.73,
+    "pp": 0.725,
     "vox": 0.004
    }
   ]
@@ -253,9 +245,9 @@
    "trades": 354
   },
   "pp": {
-   "wallets": 208,
-   "usd": 71582.72,
-   "trades": 300
+   "wallets": 207,
+   "usd": 71560.52,
+   "trades": 299
   },
   "-pp": {
    "wallets": 70,
@@ -368,7 +360,7 @@
    "note": "$16,763 bet on PP within an hour"
   }
  ],
- "newAnomalies": 2,
+ "newAnomalies": 0,
  "contracts": {
   "collateral": {
    "name": "pUSD collateral token",
@@ -384,13 +376,6 @@
   }
  },
  "trades": [
-  [
-   1795802549,
-   "0xb598e3edcc94ecf087356e9f0203c4d89f28b497",
-   22.2,
-   "pp",
-   "0x9bcb3139a11d0e7a8f6499d44b2e3b7b3e6d1faa0ece79783c36745eb984d297"
-  ],
   [
    1795802767,
    "0xed721b52d991b99692feba1b8371bee4f3c034ab",
