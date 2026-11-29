@@ -5232,5 +5232,30 @@
    "-vox": 40
   },
   "newAnomalies": []
+ },
+ {
+  "id": "2026-11-29T11Z",
+  "ts": 1795950060,
+  "prices": {
+   "psoe": 0.285,
+   "pp": 0.715,
+   "vox": 0.0025
+  },
+  "wallets": {
+   "psoe": 124,
+   "-psoe": 143,
+   "pp": 359,
+   "-pp": 79,
+   "vox": 18,
+   "-vox": 41
+  },
+  "newAnomalies": [
+   {
+    "kind": "fresh",
+    "wallet": "0xb1eb1e3822110540f242e47f5e96f1f98f7c9ce6",
+    "usd": 6863.84,
+    "note": "wallet first active 3.1 days ago, staked $6,864 against PSOE"
+   }
+  ]
  }
 ]
