@@ -1,6 +1,6 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 nov, 03:02 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 nov, 03:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
@@ -132,11 +132,11 @@ US$ 18.009 apostados por 201 billeteras en 827 apuestas, desde el 22 oct, 10:34.
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | <56 | 46% | US$ 3.487 | US$ 4.015 |
-| 56-60 | 27,5% | US$ 1.163 | US$ 2.129 |
+| 56-60 | 27% | US$ 1.163 | US$ 2.129 |
 | 61-65 | 17,5% | US$ 361 | US$ 1.739 |
 | 66-70 (ultra) | 5,5% | US$ 460 | US$ 1.519 |
-| 71-75 (ultra) | 4,9% | US$ 145 | US$ 1.371 |
-| 76+ (ultra) | 2,9% | US$ 186 | US$ 1.434 |
+| 71-75 (ultra) | 4,8% | US$ 145 | US$ 1.371 |
+| 76+ (ultra) | 2,6% | US$ 186 | US$ 1.434 |
 
 Las 5 billeteras más grandes ponen el 41,6% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
@@ -155,9 +155,9 @@ US$ 32.868 apostados por 271 billeteras en 1138 apuestas, desde el 22 oct, 02:27
 |---|---:|---:|---:|
 | <16% | 32,6% | US$ 753 | US$ 3.216 |
 | 16-18% | 41,5% | US$ 3.125 | US$ 1.875 |
-| 18-20% | 20,5% | US$ 2.009 | US$ 1.567 |
-| 20-22% (ultra) | 7,9% | US$ 2.221 | US$ 4.322 |
-| 22%+ (ultra) | 4% | US$ 3.177 | US$ 10.602 |
+| 18-20% | 20% | US$ 2.009 | US$ 1.567 |
+| 20-22% (ultra) | 7,2% | US$ 2.221 | US$ 4.322 |
+| 22%+ (ultra) | 3,9% | US$ 3.177 | US$ 10.602 |
 
 Las 5 billeteras más grandes ponen el 57,5% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
