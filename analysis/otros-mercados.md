@@ -1,6 +1,6 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 nov, 15:06 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 nov, 15:24 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
@@ -219,7 +219,7 @@ Apuestas individuales de US$ 1.000 o más:
 
 En todos estos mercados, 825 billeteras pusieron US$ 136.028 en apuestas ultra.
 226 de ellas también apuestan en el mercado principal (quién gana más escaños).
-De las 135 que tienen su historial leído, 47 también apostaron en la elección presidencial de Brasil: US$ 576.277 a Flávio Bolsonaro y US$ 399.625 a Lula (59,1% a Flávio).
+De las 143 que tienen su historial leído, 48 también apostaron en la elección presidencial de Brasil: US$ 578.825 a Flávio Bolsonaro y US$ 402.686 a Lula (59% a Flávio).
 
 Dinero en apuestas ultra por día (los días del 24 al 29 de noviembre, en negrita, son los de la veda de encuestas):
 
