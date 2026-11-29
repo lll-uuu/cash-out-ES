@@ -5503,5 +5503,72 @@
     "note": "$20,159 bet on PP within an hour"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T20Z",
+  "ts": 1795982400,
+  "prices": {
+   "psoe": 0.205,
+   "pp": 0.805,
+   "vox": 0.0005
+  },
+  "wallets": {
+   "psoe": 317,
+   "-psoe": 295,
+   "pp": 668,
+   "-pp": 213,
+   "vox": 23,
+   "-vox": 45
+  },
+  "newAnomalies": [
+   {
+    "kind": "whale",
+    "wallet": "0xa52b785a5510117ac3ae03d75d029f89a36c9480",
+    "usd": 45016.92,
+    "note": "$45,017 bet on PP within an hour"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0xd90c78b605190dc9bfd6cac93cdf4eb8a17e2ec8",
+    "usd": 6900,
+    "note": "$6,900 bet on PP within an hour"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x9e614f3202b3a3d008992295671f1fbb5b13d0c9",
+    "usd": 2426.33,
+    "note": "wallet first active 5.6 days ago, staked $2,426 against PP"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0xca8bcf1ad7021b0f137ed9980af76937cce9967b",
+    "usd": 9558.64,
+    "note": "$9,559 bet on PSOE within an hour"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0xca8bcf1ad7021b0f137ed9980af76937cce9967b",
+    "usd": 9360.13,
+    "note": "$9,360 bet on PP within an hour"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x9e614f3202b3a3d008992295671f1fbb5b13d0c9",
+    "usd": 9450.27,
+    "note": "wallet first active 5.6 days ago, staked $9,450 on PP"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
+    "usd": 8261.19,
+    "note": "$8,261 bet on PP within an hour"
+   },
+   {
+    "kind": "swing",
+    "wallet": null,
+    "usd": 0,
+    "note": "PSOE odds moved down 4.0 points in an hour"
+   }
+  ]
  }
 ]
