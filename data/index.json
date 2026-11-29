@@ -5472,5 +5472,36 @@
    "-vox": 43
   },
   "newAnomalies": []
+ },
+ {
+  "id": "2026-11-29T19Z",
+  "ts": 1795978860,
+  "prices": {
+   "psoe": 0.245,
+   "pp": 0.755,
+   "vox": 0.0035
+  },
+  "wallets": {
+   "psoe": 246,
+   "-psoe": 219,
+   "pp": 546,
+   "-pp": 162,
+   "vox": 21,
+   "-vox": 44
+  },
+  "newAnomalies": [
+   {
+    "kind": "fresh",
+    "wallet": "0x670118378ecfe8edb5df7502f2682a7463578fbe",
+    "usd": 1747.63,
+    "note": "wallet first active 0 h ago, staked $1,748 on PP"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0x49b60d2cda22653ddc8b6ef21bad6d012a7f170c",
+    "usd": 20158.6,
+    "note": "$20,159 bet on PP within an hour"
+   }
+  ]
  }
 ]
