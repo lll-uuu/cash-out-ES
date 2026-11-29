@@ -1,19 +1,19 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 nov, 11:03 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 nov, 11:06 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 3.004.690 apostados por 4214 billeteras en 27068 apuestas, desde el 26 jun, 23:15.
+US$ 3.005.383 apostados por 4214 billeteras en 27086 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | Alberto Núñez Feijóo | 90,5% | US$ 765.790 | US$ 327.584 |
-| Pedro Sánchez | 9,9% | US$ 288.834 | US$ 683.536 |
-| Santiago Abascal (ultra) | 0,2% | US$ 29.803 | US$ 406.241 |
-| Carlos Cuerpo | 0,2% | US$ 12.300 | US$ 213.173 |
+| Pedro Sánchez | 9,6% | US$ 288.834 | US$ 683.536 |
+| Santiago Abascal (ultra) | 0,2% | US$ 29.803 | US$ 406.587 |
+| Carlos Cuerpo | 0,2% | US$ 12.300 | US$ 213.519 |
 | Isabel Díaz Ayuso | 0,1% | US$ 14.866 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.018 | US$ 35.298 |
 | María Jesús Montero | 0,1% | US$ 165 | US$ 9.998 |
@@ -132,12 +132,12 @@ US$ 18.542 apostados por 211 billeteras en 849 apuestas, desde el 22 oct, 10:34.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| <56 | 47,1% | US$ 3.703 | US$ 4.089 |
-| 56-60 | 31% | US$ 1.163 | US$ 2.129 |
+| <56 | 46,7% | US$ 3.703 | US$ 4.089 |
+| 56-60 | 32% | US$ 1.163 | US$ 2.129 |
 | 61-65 | 11,5% | US$ 380 | US$ 1.739 |
 | 66-70 (ultra) | 5,5% | US$ 460 | US$ 1.529 |
-| 71-75 (ultra) | 4,2% | US$ 148 | US$ 1.573 |
-| 76+ (ultra) | 0,8% | US$ 186 | US$ 1.443 |
+| 71-75 (ultra) | 4,3% | US$ 148 | US$ 1.573 |
+| 76+ (ultra) | 3,3% | US$ 186 | US$ 1.443 |
 
 Las 5 billeteras más grandes ponen el 40,8% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
