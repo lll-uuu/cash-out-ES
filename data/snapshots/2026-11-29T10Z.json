@@ -1,8 +1,8 @@
 {
  "v": 2,
  "id": "2026-11-29T10Z",
- "ts": 1795946460,
- "at": "2026-11-29T10:01:00.000Z",
+ "ts": 1795946602,
+ "at": "2026-11-29T10:03:22.000Z",
  "final": false,
  "event": {
   "slug": "spain-general-election-winner",
@@ -22,7 +22,7 @@
   {
    "key": "pp",
    "label": "PP",
-   "price": 0.715,
+   "price": 0.72,
    "conditionId": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
    "closed": false
   },
@@ -36,18 +36,10 @@
  ],
  "prices": {
   "psoe": 0.285,
-  "pp": 0.715,
+  "pp": 0.72,
   "vox": 0.003
  },
  "priceHistory": [
-  [
-   498850,
-   {
-    "psoe": 0.285,
-    "pp": 0.715,
-    "vox": 0.0045
-   }
-  ],
   [
    498851,
    {
@@ -236,7 +228,7 @@
    498874,
    {
     "psoe": 0.285,
-    "pp": 0.715,
+    "pp": 0.72,
     "vox": 0.003
    }
   ]
@@ -433,7 +425,7 @@
    "note": "$7,200 bet against PSOE within an hour"
   }
  ],
- "newAnomalies": 3,
+ "newAnomalies": 0,
  "contracts": {
   "collateral": {
    "name": "pUSD collateral token",

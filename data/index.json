@@ -5217,10 +5217,10 @@
  },
  {
   "id": "2026-11-29T10Z",
-  "ts": 1795946460,
+  "ts": 1795946602,
   "prices": {
    "psoe": 0.285,
-   "pp": 0.715,
+   "pp": 0.72,
    "vox": 0.003
   },
   "wallets": {
@@ -5231,25 +5231,6 @@
    "vox": 15,
    "-vox": 40
   },
-  "newAnomalies": [
-   {
-    "kind": "whale",
-    "wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
-    "usd": 8925,
-    "note": "$8,925 bet against PP within an hour"
-   },
-   {
-    "kind": "whale",
-    "wallet": "0xe79f163ccbe6903f30d9cd76b86448955cfa224f",
-    "usd": 5700,
-    "note": "$5,700 bet on PP within an hour"
-   },
-   {
-    "kind": "whale",
-    "wallet": "0x94b9e9764fd9940d6a13d6f1110065923ed12592",
-    "usd": 7200,
-    "note": "$7,200 bet against PSOE within an hour"
-   }
-  ]
+  "newAnomalies": []
  }
 ]
