@@ -5417,5 +5417,42 @@
     "note": "PSOE odds moved down 7.5 points in an hour"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T17Z",
+  "ts": 1795971660,
+  "prices": {
+   "psoe": 0.195,
+   "pp": 0.795,
+   "vox": 0.002
+  },
+  "wallets": {
+   "psoe": 185,
+   "-psoe": 192,
+   "pp": 486,
+   "-pp": 119,
+   "vox": 20,
+   "-vox": 41
+  },
+  "newAnomalies": [
+   {
+    "kind": "whale",
+    "wallet": "0xa52b785a5510117ac3ae03d75d029f89a36c9480",
+    "usd": 22001,
+    "note": "$22,001 bet on PP within an hour"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+    "usd": 19794.65,
+    "note": "$19,795 bet on PP within an hour"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x25971659de58869ace26636a177cf62f859fd32d",
+    "usd": 2430,
+    "note": "wallet first active 3 h ago, staked $2,430 against PSOE"
+   }
+  ]
  }
 ]
