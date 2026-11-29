@@ -5282,5 +5282,42 @@
     "note": "$9,354 bet against PSOE within an hour"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T13Z",
+  "ts": 1795957260,
+  "prices": {
+   "psoe": 0.275,
+   "pp": 0.725,
+   "vox": 0.0025
+  },
+  "wallets": {
+   "psoe": 140,
+   "-psoe": 149,
+   "pp": 383,
+   "-pp": 81,
+   "vox": 18,
+   "-vox": 42
+  },
+  "newAnomalies": [
+   {
+    "kind": "fresh",
+    "wallet": "0x4d1c546de1bfdfb238f987af1cf564d8f782d420",
+    "usd": 1584,
+    "note": "wallet first active 0 h ago, staked $1,584 on PP"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x704df6a6d5f3293c5fbfef8fa35925818ea8387c",
+    "usd": 1125,
+    "note": "wallet first active 1.4 days ago, staked $1,125 on PP"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0x934a375567da25fb5b8989b870d62087fd4ca684",
+    "usd": 12000,
+    "note": "$12,000 bet on PP within an hour"
+   }
+  ]
  }
 ]
