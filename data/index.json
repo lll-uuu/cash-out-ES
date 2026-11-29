@@ -5171,5 +5171,30 @@
    "-vox": 34
   },
   "newAnomalies": []
+ },
+ {
+  "id": "2026-11-29T08Z",
+  "ts": 1795939260,
+  "prices": {
+   "psoe": 0.275,
+   "pp": 0.725,
+   "vox": 0.003
+  },
+  "wallets": {
+   "psoe": 115,
+   "-psoe": 111,
+   "pp": 302,
+   "-pp": 71,
+   "vox": 15,
+   "-vox": 40
+  },
+  "newAnomalies": [
+   {
+    "kind": "whale",
+    "wallet": "0x2d99e29c4f066ba32098c65e4c7454b277d94ca3",
+    "usd": 5677.24,
+    "note": "$5,677 bet against Vox within an hour"
+   }
+  ]
  }
 ]
