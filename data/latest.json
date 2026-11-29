@@ -1,8 +1,8 @@
 {
  "v": 2,
  "id": "2026-11-29T14Z",
- "ts": 1795960860,
- "at": "2026-11-29T14:01:00.000Z",
+ "ts": 1795961082,
+ "at": "2026-11-29T14:04:42.000Z",
  "final": false,
  "event": {
   "slug": "spain-general-election-winner",
@@ -22,7 +22,7 @@
   {
    "key": "pp",
    "label": "PP",
-   "price": 0.715,
+   "price": 0.725,
    "conditionId": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
    "closed": false
   },
@@ -36,18 +36,10 @@
  ],
  "prices": {
   "psoe": 0.295,
-  "pp": 0.715,
+  "pp": 0.725,
   "vox": 0.0025
  },
  "priceHistory": [
-  [
-   498854,
-   {
-    "psoe": 0.285,
-    "pp": 0.715,
-    "vox": 0.0045
-   }
-  ],
   [
    498855,
    {
@@ -236,25 +228,25 @@
    498878,
    {
     "psoe": 0.295,
-    "pp": 0.715,
+    "pp": 0.725,
     "vox": 0.0025
    }
   ]
  ],
  "totals": {
   "psoe": {
-   "wallets": 150,
-   "usd": 37744.67,
-   "trades": 229
+   "wallets": 149,
+   "usd": 37734.71,
+   "trades": 228
   },
   "-psoe": {
-   "wallets": 155,
-   "usd": 67900.78,
-   "trades": 500
+   "wallets": 157,
+   "usd": 67906.47,
+   "trades": 499
   },
   "pp": {
    "wallets": 414,
-   "usd": 197337.32,
+   "usd": 197328.29,
    "trades": 810
   },
   "-pp": {
@@ -487,41 +479,6 @@
   }
  },
  "trades": [
-  [
-   1795874548,
-   "0x6597b6c72d82b0b88d04e8a32912983998efd8bd",
-   10,
-   "pp",
-   "0x9b19ffcb194babf96e5593a20f2f407ffc71d6f4c5acf82823ca2250394f9979"
-  ],
-  [
-   1795874549,
-   "0x63da4c4c0e904e14b5a6dfe78ae6ae90d6dd586b",
-   0.03,
-   "-psoe",
-   "0xf520065243ce45a8abcb6f906b53c6cac16335fc223963d4446eafb07f3d3385"
-  ],
-  [
-   1795874549,
-   "0x95556ca484e0f50211d4ce7b956f55fe1d6912da",
-   0.01,
-   "-psoe",
-   "0x7f82985eef4b863a3d4d38c4bd2cdc2bad2cabc3c604519bb94b2574cb047251"
-  ],
-  [
-   1795874549,
-   "0xffa067c5a5ae8f4451f00c06aaed0e7be98ccd4a",
-   9.96,
-   "psoe",
-   "0xd675e69b219814323e59360cda456b1593d91887d718039041d771bd5e8b7518"
-  ],
-  [
-   1795874558,
-   "0x08138ca9a2bc63efd2549820a4bfce6e2d9e908f",
-   1.61,
-   "-psoe",
-   "0x568a775b08e6a176cb861dd00670845a7cf5f3d37dad9657a83d4eefc9189788"
-  ],
   [
    1795874768,
    "0x63da4c4c0e904e14b5a6dfe78ae6ae90d6dd586b",
@@ -13576,6 +13533,27 @@
    1,
    "-pp",
    "0x8cd97c84137382a79e90c7d33842bf399a15aee80a3dbc8936f0c61dc732078c"
+  ],
+  [
+   1795960864,
+   "0xf0e214c73c24a7f87f894e67c3d97c4ec969991b",
+   6.39,
+   "-psoe",
+   "0x71125b0445a37fd3d0cf9ca18907a4cf46d0060f32075229223a64d23aa4d1f7"
+  ],
+  [
+   1795960922,
+   "0x963fbc95a6ef88bdba7c9de088cc85ec1370b18d",
+   0.97,
+   "pp",
+   "0xa428ab33d955f09d753afdcae1ed6996c6fc93746b6645b656f04c47eef6f9ff"
+  ],
+  [
+   1795961006,
+   "0x5783f38be90e11435aae24cc0d513fb29148166e",
+   0.95,
+   "-psoe",
+   "0xb9a653c41c042948c4e7599539a03700721279d66cab0c88712581935d838038"
   ]
  ]
 }
