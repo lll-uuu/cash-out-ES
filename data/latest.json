@@ -1,8 +1,8 @@
 {
  "v": 2,
  "id": "2026-11-29T18Z",
- "ts": 1795975260,
- "at": "2026-11-29T18:01:00.000Z",
+ "ts": 1795975436,
+ "at": "2026-11-29T18:03:56.000Z",
  "final": false,
  "event": {
   "slug": "spain-general-election-winner",
@@ -15,14 +15,14 @@
   {
    "key": "psoe",
    "label": "PSOE",
-   "price": 0.205,
+   "price": 0.225,
    "conditionId": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
    "closed": false
   },
   {
    "key": "pp",
    "label": "PP",
-   "price": 0.785,
+   "price": 0.775,
    "conditionId": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
    "closed": false
   },
@@ -35,19 +35,11 @@
   }
  ],
  "prices": {
-  "psoe": 0.205,
-  "pp": 0.785,
+  "psoe": 0.225,
+  "pp": 0.775,
   "vox": 0.002
  },
  "priceHistory": [
-  [
-   498858,
-   {
-    "psoe": 0.275,
-    "pp": 0.725,
-    "vox": 0.004
-   }
-  ],
   [
    498859,
    {
@@ -235,8 +227,8 @@
   [
    498882,
    {
-    "psoe": 0.205,
-    "pp": 0.785,
+    "psoe": 0.225,
+    "pp": 0.775,
     "vox": 0.002
    }
   ]
@@ -248,9 +240,9 @@
    "trades": 360
   },
   "-psoe": {
-   "wallets": 199,
-   "usd": 94585.37,
-   "trades": 521
+   "wallets": 198,
+   "usd": 94574.95,
+   "trades": 520
   },
   "pp": {
    "wallets": 510,
@@ -557,13 +549,6 @@
   }
  },
  "trades": [
-  [
-   1795889009,
-   "0xf9897fcfda43aaa48040f86d9b9829668204aca2",
-   10.42,
-   "-psoe",
-   "0xcbaac41fc7dedfe6d8af16a3e461658a30683f99e8017d37728bb555a185fba8"
-  ],
   [
    1795889115,
    "0x032eb1bc893940263ad0b01889f262fc232f2a9e",
