@@ -1,19 +1,19 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 nov, 15:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 nov, 15:06 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 3.167.585 apostados por 4370 billeteras en 28226 apuestas, desde el 26 jun, 23:15.
+US$ 3.171.456 apostados por 4375 billeteras en 28264 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 89,5% | US$ 821.606 | US$ 332.715 |
-| Pedro Sánchez | 10,7% | US$ 301.634 | US$ 710.441 |
-| Santiago Abascal (ultra) | 0,2% | US$ 30.444 | US$ 434.913 |
-| Carlos Cuerpo | 0,2% | US$ 12.318 | US$ 246.072 |
+| Alberto Núñez Feijóo | 89,5% | US$ 821.614 | US$ 332.958 |
+| Pedro Sánchez | 10,8% | US$ 301.955 | US$ 710.442 |
+| Santiago Abascal (ultra) | 0,3% | US$ 30.444 | US$ 436.573 |
+| Carlos Cuerpo | 0,2% | US$ 12.318 | US$ 247.708 |
 | Isabel Díaz Ayuso | 0,1% | US$ 14.876 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.018 | US$ 35.298 |
 | María Jesús Montero | 0,1% | US$ 165 | US$ 9.998 |
@@ -83,11 +83,11 @@ Ninguna ballena (US$ 5.000+ en una hora).
 
 ## Spain General Election: PP + Vox get 50%+ of Vote?
 
-US$ 33.742 apostados por 241 billeteras en 643 apuestas, desde el 14 oct, 15:50.
+US$ 33.757 apostados por 242 billeteras en 644 apuestas, desde el 14 oct, 15:50.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Sí (ultra) | 26,5% | US$ 14.055 | US$ 19.687 |
+| Sí (ultra) | 26,5% | US$ 14.055 | US$ 19.702 |
 
 Las 5 billeteras más grandes ponen el 43,4% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
@@ -133,7 +133,7 @@ US$ 18.919 apostados por 218 billeteras en 876 apuestas, desde el 22 oct, 10:34.
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | <56 | 41,1% | US$ 3.709 | US$ 4.209 |
-| 56-60 | 37% | US$ 1.193 | US$ 2.154 |
+| 56-60 | 35,5% | US$ 1.193 | US$ 2.154 |
 | 61-65 | 16% | US$ 405 | US$ 1.758 |
 | 66-70 (ultra) | 5,6% | US$ 463 | US$ 1.578 |
 | 71-75 (ultra) | 5,9% | US$ 148 | US$ 1.622 |
