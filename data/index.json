@@ -5196,5 +5196,23 @@
     "note": "$5,677 bet against Vox within an hour"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T09Z",
+  "ts": 1795942860,
+  "prices": {
+   "psoe": 0.275,
+   "pp": 0.725,
+   "vox": 0.003
+  },
+  "wallets": {
+   "psoe": 119,
+   "-psoe": 123,
+   "pp": 304,
+   "-pp": 74,
+   "vox": 15,
+   "-vox": 40
+  },
+  "newAnomalies": []
  }
 ]
