@@ -5362,5 +5362,60 @@
     "note": "wallet first active 1.9 days ago, staked $2,400 on PP"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T16Z",
+  "ts": 1795968060,
+  "prices": {
+   "psoe": 0.21,
+   "pp": 0.785,
+   "vox": 0.005
+  },
+  "wallets": {
+   "psoe": 165,
+   "-psoe": 181,
+   "pp": 457,
+   "-pp": 105,
+   "vox": 20,
+   "-vox": 37
+  },
+  "newAnomalies": [
+   {
+    "kind": "fresh",
+    "wallet": "0x9e614f3202b3a3d008992295671f1fbb5b13d0c9",
+    "usd": 15210.49,
+    "note": "wallet first active 5.4 days ago, staked $15,210 on PP"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x49b051f8f431cadbabdf0f4477c932285d58b767",
+    "usd": 5909.75,
+    "note": "wallet first active 0 h ago, staked $5,910 on PP"
+   },
+   {
+    "kind": "whale",
+    "wallet": "0x11fe37681425fe3ca257d6b6a00425d19c6d5697",
+    "usd": 13017.04,
+    "note": "$13,017 bet against PSOE within an hour"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x9e614f3202b3a3d008992295671f1fbb5b13d0c9",
+    "usd": 5187.52,
+    "note": "wallet first active 5.4 days ago, staked $5,188 against PP"
+   },
+   {
+    "kind": "fresh",
+    "wallet": "0x2e94121e86eaa2cb4262d06fafcfee303d72356b",
+    "usd": 2598.71,
+    "note": "wallet first active 0 h ago, staked $2,599 on PP"
+   },
+   {
+    "kind": "swing",
+    "wallet": null,
+    "usd": 0,
+    "note": "PSOE odds moved down 7.5 points in an hour"
+   }
+  ]
  }
 ]
