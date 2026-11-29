@@ -5454,5 +5454,23 @@
     "note": "wallet first active 3 h ago, staked $2,430 against PSOE"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T18Z",
+  "ts": 1795975260,
+  "prices": {
+   "psoe": 0.205,
+   "pp": 0.785,
+   "vox": 0.002
+  },
+  "wallets": {
+   "psoe": 210,
+   "-psoe": 199,
+   "pp": 510,
+   "-pp": 138,
+   "vox": 20,
+   "-vox": 43
+  },
+  "newAnomalies": []
  }
 ]
