@@ -1,6 +1,6 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 nov, 07:02 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 nov, 07:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
@@ -132,12 +132,12 @@ US$ 18.162 apostados por 205 billeteras en 837 apuestas, desde el 22 oct, 10:34.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| <56 | 47,3% | US$ 3.595 | US$ 4.017 |
-| 56-60 | 28,5% | US$ 1.163 | US$ 2.129 |
+| <56 | 47,2% | US$ 3.595 | US$ 4.017 |
+| 56-60 | 27,5% | US$ 1.163 | US$ 2.129 |
 | 61-65 | 16,5% | US$ 378 | US$ 1.739 |
 | 66-70 (ultra) | 5,5% | US$ 460 | US$ 1.529 |
 | 71-75 (ultra) | 4,4% | US$ 147 | US$ 1.380 |
-| 76+ (ultra) | 0,8% | US$ 186 | US$ 1.439 |
+| 76+ (ultra) | 0,7% | US$ 186 | US$ 1.439 |
 
 Las 5 billeteras más grandes ponen el 41,3% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
