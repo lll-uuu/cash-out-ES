@@ -5013,5 +5013,23 @@
     "note": "$7,400 bet on PP within an hour"
    }
   ]
+ },
+ {
+  "id": "2026-11-29T01Z",
+  "ts": 1795914060,
+  "prices": {
+   "psoe": 0.265,
+   "pp": 0.735,
+   "vox": 0.0065
+  },
+  "wallets": {
+   "psoe": 121,
+   "-psoe": 108,
+   "pp": 250,
+   "-pp": 76,
+   "vox": 14,
+   "-vox": 38
+  },
+  "newAnomalies": []
  }
 ]
