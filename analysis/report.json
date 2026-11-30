@@ -1,8 +1,8 @@
 {
- "generatedAt": 1795962135,
- "hoursRecorded": 327,
+ "generatedAt": 1796058254,
+ "hoursRecorded": 333,
  "from": "2026-10-05T19Z",
- "to": "2026-11-29T14Z",
+ "to": "2026-11-29T19Z",
  "thresholds": {
   "bigWalletUsd": 5000,
   "baselineSample": 150,
@@ -16,113 +16,113 @@
  "groups": [
   {
    "label": "Todas las billeteras",
-   "wallets": 2284,
-   "usd": 1026642.51,
+   "wallets": 2677,
+   "usd": 1446953.12,
    "pct": {
-    "psoe": 16.8,
-    "-psoe": 19.4,
-    "pp": 43,
-    "-pp": 15.9,
-    "vox": 0.4,
-    "-vox": 4.6
+    "psoe": 14.1,
+    "-psoe": 19.1,
+    "pp": 48.2,
+    "-pp": 14.1,
+    "vox": 0.3,
+    "-vox": 4.2
    }
   },
   {
    "label": "Grandes apostadores",
-   "wallets": 43,
-   "usd": 510461.38,
+   "wallets": 68,
+   "usd": 857871.19,
    "pct": {
-    "psoe": 17.2,
-    "-psoe": 21.3,
-    "pp": 43.1,
-    "-pp": 16.6,
+    "psoe": 13.2,
+    "-psoe": 20.5,
+    "pp": 49.7,
+    "-pp": 14.1,
     "vox": 0,
-    "-vox": 1.7
+    "-vox": 2.4
    }
   },
   {
    "label": "…ballenas",
-   "wallets": 19,
-   "usd": 328259.92,
+   "wallets": 24,
+   "usd": 507339.13,
    "pct": {
-    "psoe": 16.7,
-    "-psoe": 21.6,
-    "pp": 47.1,
-    "-pp": 12.9,
+    "psoe": 13.3,
+    "-psoe": 18.2,
+    "pp": 58.9,
+    "-pp": 8.6,
     "vox": 0,
-    "-vox": 1.7
+    "-vox": 1.1
    }
   },
   {
    "label": "…billeteras nuevas señaladas",
-   "wallets": 7,
-   "usd": 45849.75,
+   "wallets": 12,
+   "usd": 94453.68,
    "pct": {
-    "psoe": 27.9,
-    "-psoe": 16,
-    "pp": 21.6,
-    "-pp": 34.4,
+    "psoe": 13.7,
+    "-psoe": 11.4,
+    "pp": 50.1,
+    "-pp": 24.8,
     "vox": 0,
     "-vox": 0
    }
   }
  ],
  "concentration": {
-  "bigWalletsPct": 1.9,
-  "bigUsdPct": 49.7
+  "bigWalletsPct": 2.5,
+  "bigUsdPct": 59.3
  },
  "hourOfDay": {
   "big": [
+   2.1,
+   6.2,
+   0.8,
    3.5,
-   10.4,
-   1.4,
-   5.9,
-   4.3,
-   2.7,
-   3.5,
-   2,
-   1.6,
-   3.3,
-   7.2,
-   3.7,
    3.1,
-   4.7,
+   1.7,
+   2.1,
    1.3,
-   1.8,
+   1,
+   2.1,
+   5,
+   2.5,
+   2.1,
    3,
-   5.1,
-   9.2,
-   5.8,
-   9.6,
-   1.8,
-   1.1,
-   3.9
+   1.3,
+   3.2,
+   7.5,
+   8.9,
+   7.4,
+   5.4,
+   24.1,
+   1.3,
+   1.3,
+   2.8
   ],
   "rest": [
-   4.2,
-   2.2,
-   1,
-   1.7,
-   2.3,
-   1.8,
-   1.4,
+   3.6,
    1.9,
-   3,
-   3.3,
-   5.4,
-   8.4,
-   5.7,
-   4.6,
-   5.9,
-   3.5,
-   4.4,
-   4.4,
-   7.8,
-   4.2,
-   7.5,
+   0.9,
+   1.4,
+   1.2,
+   1.4,
+   1.1,
+   1.5,
+   2.5,
+   2.8,
+   3.7,
+   6.9,
+   4.7,
+   3.7,
    4.3,
-   6.1,
-   5.1
+   3.7,
+   5.8,
+   6,
+   9.3,
+   6.2,
+   15.8,
+   3.5,
+   4.5,
+   3.8
   ]
  },
  "sides": [
@@ -134,16 +134,16 @@
      "usd": 16276.69
     },
     "-psoe": {
-     "wallets": 1,
-     "usd": 9368.69
+     "wallets": 3,
+     "usd": 20572.75
     },
     "pp": {
-     "wallets": 15,
-     "usd": 148460.74
+     "wallets": 20,
+     "usd": 260415.19
     },
     "-pp": {
-     "wallets": 1,
-     "usd": 6725
+     "wallets": 0,
+     "usd": 0
     },
     "vox": {
      "wallets": 0,
@@ -155,25 +155,25 @@
     }
    },
    "mixed": {
-    "wallets": 24,
-    "usd": 323953.02
+    "wallets": 43,
+    "usd": 554929.32
    },
    "usd": {
-    "psoe": 88052.67,
-    "-psoe": 108892.02,
-    "pp": 219991.21,
-    "-pp": 84669.73,
-    "vox": 0,
-    "-vox": 8855.75
+    "psoe": 113613.39,
+    "-psoe": 175938.12,
+    "pp": 426040.07,
+    "-pp": 121072.43,
+    "vox": 192.71,
+    "-vox": 21014.47
    },
-   "total": 510461.3800000001,
+   "total": 857871.1899999995,
    "pct": {
-    "psoe": 17.2,
-    "-psoe": 21.3,
-    "pp": 43.1,
-    "-pp": 16.6,
+    "psoe": 13.2,
+    "-psoe": 20.5,
+    "pp": 49.7,
+    "-pp": 14.1,
     "vox": 0,
-    "-vox": 1.7
+    "-vox": 2.4
    }
   },
   {
@@ -185,15 +185,15 @@
     },
     "-psoe": {
      "wallets": 1,
-     "usd": 9368.69
+     "usd": 13017.04
     },
     "pp": {
-     "wallets": 8,
-     "usd": 124287.48
+     "wallets": 10,
+     "usd": 222586.84
     },
     "-pp": {
-     "wallets": 1,
-     "usd": 6725
+     "wallets": 0,
+     "usd": 0
     },
     "vox": {
      "wallets": 0,
@@ -205,25 +205,25 @@
     }
    },
    "mixed": {
-    "wallets": 7,
-    "usd": 165924.82
+    "wallets": 11,
+    "usd": 249781.32
    },
    "usd": {
-    "psoe": 54824.97,
-    "-psoe": 70816.05,
-    "pp": 154539.47,
-    "-pp": 42402.19,
+    "psoe": 67245.31,
+    "-psoe": 92328.36,
+    "pp": 298666.17,
+    "-pp": 43422.05,
     "vox": 0,
     "-vox": 5677.24
    },
-   "total": 328259.92000000004,
+   "total": 507339.1299999999,
    "pct": {
-    "psoe": 16.7,
-    "-psoe": 21.6,
-    "pp": 47.1,
-    "-pp": 12.9,
+    "psoe": 13.3,
+    "-psoe": 18.2,
+    "pp": 58.9,
+    "-pp": 8.6,
     "vox": 0,
-    "-vox": 1.7
+    "-vox": 1.1
    }
   },
   {
@@ -234,12 +234,12 @@
      "usd": 0
     },
     "-psoe": {
-     "wallets": 0,
-     "usd": 0
+     "wallets": 1,
+     "usd": 2555.71
     },
     "pp": {
-     "wallets": 5,
-     "usd": 8409.31
+     "wallets": 8,
+     "usd": 21065.4
     },
     "-pp": {
      "wallets": 0,
@@ -255,23 +255,23 @@
     }
    },
    "mixed": {
-    "wallets": 2,
-    "usd": 37440.44
+    "wallets": 3,
+    "usd": 70832.57
    },
    "usd": {
-    "psoe": 12795.51,
-    "-psoe": 7352.43,
-    "pp": 9909.31,
-    "-pp": 15792.5,
+    "psoe": 12964.79,
+    "-psoe": 10730.66,
+    "pp": 47351.88,
+    "-pp": 23406.35,
     "vox": 0,
     "-vox": 0
    },
-   "total": 45849.75,
+   "total": 94453.68000000002,
    "pct": {
-    "psoe": 27.9,
-    "-psoe": 16,
-    "pp": 21.6,
-    "-pp": 34.4,
+    "psoe": 13.7,
+    "-psoe": 11.4,
+    "pp": 50.1,
+    "-pp": 24.8,
     "vox": 0,
     "-vox": 0
    }
@@ -280,71 +280,71 @@
    "label": "Demás billeteras",
    "stick": {
     "psoe": {
-     "wallets": 360,
-     "usd": 31467.06
+     "wallets": 396,
+     "usd": 32733.7
     },
     "-psoe": {
-     "wallets": 156,
-     "usd": 21923.89
+     "wallets": 185,
+     "usd": 24891.26
     },
     "pp": {
-     "wallets": 882,
-     "usd": 173083.81
+     "wallets": 1040,
+     "usd": 206215.42
     },
     "-pp": {
-     "wallets": 99,
-     "usd": 17365.31
+     "wallets": 105,
+     "usd": 18034.34
     },
     "vox": {
-     "wallets": 43,
-     "usd": 1490.46
+     "wallets": 46,
+     "usd": 1673.97
     },
     "-vox": {
      "wallets": 62,
-     "usd": 7200.33
+     "usd": 11785.92
     }
    },
    "mixed": {
-    "wallets": 639,
-    "usd": 263650.27
+    "wallets": 775,
+    "usd": 293747.32
    },
    "usd": {
-    "psoe": 83941.14,
-    "-psoe": 89908.62,
-    "pp": 221578.08,
-    "-pp": 78521.03,
-    "vox": 3599.95,
-    "-vox": 38632.31
+    "psoe": 89770.24,
+    "-psoe": 100171.23,
+    "pp": 270870.15,
+    "-pp": 83651.87,
+    "vox": 4299.46,
+    "-vox": 40318.98
    },
-   "total": 516181.12999999995,
+   "total": 589081.9299999992,
    "pct": {
-    "psoe": 16.3,
-    "-psoe": 17.4,
-    "pp": 42.9,
-    "-pp": 15.2,
+    "psoe": 15.2,
+    "-psoe": 17,
+    "pp": 46,
+    "-pp": 14.2,
     "vox": 0.7,
-    "-vox": 7.5
+    "-vox": 6.8
    }
   }
  ],
  "daily": [
   {
    "day": "2026-10-05",
-   "bigWallets": 1,
-   "bigUsd": 12.4,
+   "bigWallets": 3,
+   "bigUsd": 26.57,
    "bigPct": {
     "psoe": 0,
     "-psoe": 0,
-    "pp": 100,
-    "-pp": 0,
+    "pp": 46.7,
+    "-pp": 53.3,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 13.8,
-    "-psoe": 8.1,
-    "pp": 73.2,
-    "-pp": 4.9,
+    "psoe": 14,
+    "-psoe": 8.2,
+    "pp": 74.5,
+    "-pp": 3.2,
     "vox": 0,
     "-vox": 0
    },
@@ -356,21 +356,21 @@
   },
   {
    "day": "2026-10-06",
-   "bigWallets": 3,
-   "bigUsd": 3785.23,
+   "bigWallets": 8,
+   "bigUsd": 4892.6,
    "bigPct": {
-    "psoe": 41.3,
-    "-psoe": 31.8,
-    "pp": 16.7,
-    "-pp": 10.2,
+    "psoe": 33.7,
+    "-psoe": 39.8,
+    "pp": 13,
+    "-pp": 13.5,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 24.4,
-    "-psoe": 23.3,
-    "pp": 38.2,
-    "-pp": 14.1,
+    "psoe": 25.6,
+    "-psoe": 20.1,
+    "pp": 40.9,
+    "-pp": 13.3,
     "vox": 0,
     "-vox": 0
    },
@@ -382,21 +382,21 @@
   },
   {
    "day": "2026-10-07",
-   "bigWallets": 5,
-   "bigUsd": 3022.34,
+   "bigWallets": 7,
+   "bigUsd": 3734.55,
    "bigPct": {
-    "psoe": 16,
-    "-psoe": 13.4,
-    "pp": 56.8,
-    "-pp": 13.9,
+    "psoe": 14.2,
+    "-psoe": 20.5,
+    "pp": 48.9,
+    "-pp": 16.4,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 18.7,
-    "-psoe": 28.3,
-    "pp": 32.2,
-    "-pp": 20.8,
+    "psoe": 19.9,
+    "-psoe": 26,
+    "pp": 33.9,
+    "-pp": 20.2,
     "vox": 0,
     "-vox": 0
    },
@@ -408,21 +408,21 @@
   },
   {
    "day": "2026-10-08",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 2,
+   "bigUsd": 628.73,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
-    "pp": 0,
+    "-psoe": 35.5,
+    "pp": 64.5,
     "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
     "psoe": 0,
-    "-psoe": 38.6,
-    "pp": 61.2,
-    "-pp": 0.3,
+    "-psoe": 42.6,
+    "pp": 56.7,
+    "-pp": 0.6,
     "vox": 0,
     "-vox": 0
    },
@@ -434,21 +434,21 @@
   },
   {
    "day": "2026-10-09",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 2,
+   "bigUsd": 586.92,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 0,
-    "pp": 0,
-    "-pp": 0,
+    "psoe": 1.2,
+    "-psoe": 72.6,
+    "pp": 21.7,
+    "-pp": 4.5,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 7.5,
-    "-psoe": 20.9,
-    "pp": 70.7,
-    "-pp": 0.9,
+    "psoe": 9.1,
+    "-psoe": 7.5,
+    "pp": 83.3,
+    "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
@@ -460,21 +460,21 @@
   },
   {
    "day": "2026-10-10",
-   "bigWallets": 2,
-   "bigUsd": 296.93,
+   "bigWallets": 3,
+   "bigUsd": 307.01,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 30.2,
-    "pp": 69.8,
+    "-psoe": 32.5,
+    "pp": 67.5,
     "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
     "psoe": 5.7,
-    "-psoe": 15.7,
-    "pp": 76.7,
-    "-pp": 1.9,
+    "-psoe": 15.1,
+    "pp": 77.2,
+    "-pp": 2,
     "vox": 0,
     "-vox": 0
    },
@@ -512,20 +512,20 @@
   },
   {
    "day": "2026-10-12",
-   "bigWallets": 1,
-   "bigUsd": 184.92,
+   "bigWallets": 2,
+   "bigUsd": 244.56,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
-    "pp": 100,
+    "-psoe": 24.4,
+    "pp": 75.6,
     "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 9.7,
-    "-psoe": 59.9,
-    "pp": 28.1,
+    "psoe": 10,
+    "-psoe": 58.8,
+    "pp": 28.9,
     "-pp": 2.3,
     "vox": 0,
     "-vox": 0
@@ -538,21 +538,21 @@
   },
   {
    "day": "2026-10-13",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 1,
+   "bigUsd": 61.77,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
+    "-psoe": 100,
     "pp": 0,
     "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 4.4,
-    "-psoe": 63.6,
-    "pp": 24.3,
-    "-pp": 7.7,
+    "psoe": 4.5,
+    "-psoe": 62,
+    "pp": 25.4,
+    "-pp": 8.1,
     "vox": 0,
     "-vox": 0
    },
@@ -564,21 +564,21 @@
   },
   {
    "day": "2026-10-14",
-   "bigWallets": 2,
-   "bigUsd": 228.35,
+   "bigWallets": 4,
+   "bigUsd": 369.19,
    "bigPct": {
-    "psoe": 92.6,
+    "psoe": 57.3,
     "-psoe": 0,
     "pp": 0,
-    "-pp": 7.4,
+    "-pp": 42.7,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 27.9,
+    "psoe": 29.4,
     "-psoe": 0.4,
-    "pp": 4.5,
-    "-pp": 67.2,
+    "pp": 4.7,
+    "-pp": 65.5,
     "vox": 0,
     "-vox": 0
    },
@@ -590,21 +590,21 @@
   },
   {
    "day": "2026-10-15",
-   "bigWallets": 1,
-   "bigUsd": 161.67,
+   "bigWallets": 3,
+   "bigUsd": 268.81,
    "bigPct": {
-    "psoe": 1,
-    "-psoe": 0,
+    "psoe": 0.6,
+    "-psoe": 38.6,
     "pp": 0,
-    "-pp": 99,
+    "-pp": 60.8,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 10.5,
-    "-psoe": 48.4,
-    "pp": 33.9,
-    "-pp": 7.2,
+    "psoe": 11.5,
+    "-psoe": 43.6,
+    "pp": 37.3,
+    "-pp": 7.6,
     "vox": 0,
     "-vox": 0
    },
@@ -694,21 +694,21 @@
   },
   {
    "day": "2026-10-19",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 1,
+   "bigUsd": 11.03,
    "bigPct": {
     "psoe": 0,
     "-psoe": 0,
     "pp": 0,
-    "-pp": 0,
+    "-pp": 100,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 26.5,
+    "psoe": 27,
     "-psoe": 0.2,
-    "pp": 71.3,
-    "-pp": 2,
+    "pp": 72.5,
+    "-pp": 0.3,
     "vox": 0,
     "-vox": 0
    },
@@ -798,21 +798,21 @@
   },
   {
    "day": "2026-10-23",
-   "bigWallets": 6,
-   "bigUsd": 3208.22,
+   "bigWallets": 9,
+   "bigUsd": 3979.01,
    "bigPct": {
-    "psoe": 71.6,
-    "-psoe": 21.2,
-    "pp": 6.3,
-    "-pp": 1,
+    "psoe": 57.7,
+    "-psoe": 30.2,
+    "pp": 5.6,
+    "-pp": 6.4,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 22.3,
-    "-psoe": 39.9,
-    "pp": 12,
-    "-pp": 25.8,
+    "psoe": 24.8,
+    "-psoe": 36.7,
+    "pp": 13.1,
+    "-pp": 25.4,
     "vox": 0,
     "-vox": 0
    },
@@ -824,23 +824,23 @@
   },
   {
    "day": "2026-10-24",
-   "bigWallets": 4,
-   "bigUsd": 154.17,
+   "bigWallets": 6,
+   "bigUsd": 322.27,
    "bigPct": {
-    "psoe": 85,
-    "-psoe": 14.9,
+    "psoe": 40.7,
+    "-psoe": 47.8,
     "pp": 0,
-    "-pp": 0,
+    "-pp": 2.3,
     "vox": 0,
-    "-vox": 0
+    "-vox": 9.2
    },
    "restPct": {
-    "psoe": 0.9,
-    "-psoe": 29.4,
-    "pp": 66.7,
-    "-pp": 0.7,
+    "psoe": 1,
+    "-psoe": 25.4,
+    "pp": 72.2,
+    "-pp": 0.3,
     "vox": 0,
-    "-vox": 2.3
+    "-vox": 1
    },
    "odds": {
     "psoe": 23,
@@ -850,22 +850,22 @@
   },
   {
    "day": "2026-10-25",
-   "bigWallets": 2,
-   "bigUsd": 1295.64,
+   "bigWallets": 4,
+   "bigUsd": 1504,
    "bigPct": {
-    "psoe": 20.9,
-    "-psoe": 0,
-    "pp": 79,
+    "psoe": 18.8,
+    "-psoe": 13,
+    "pp": 68.1,
     "-pp": 0,
     "vox": 0,
-    "-vox": 0
+    "-vox": 0.1
    },
    "restPct": {
-    "psoe": 10,
-    "-psoe": 79.5,
-    "pp": 10.1,
+    "psoe": 10.3,
+    "-psoe": 78.5,
+    "pp": 10.8,
     "-pp": 0.3,
-    "vox": 0,
+    "vox": 0.1,
     "-vox": 0.1
    },
    "odds": {
@@ -876,23 +876,23 @@
   },
   {
    "day": "2026-10-26",
-   "bigWallets": 4,
-   "bigUsd": 3135.92,
+   "bigWallets": 7,
+   "bigUsd": 3550.86,
    "bigPct": {
-    "psoe": 2.1,
-    "-psoe": 27.1,
-    "pp": 70.8,
-    "-pp": 0,
+    "psoe": 3.1,
+    "-psoe": 24.7,
+    "pp": 62.6,
+    "-pp": 9.7,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 44.8,
-    "-psoe": 14,
-    "pp": 5.4,
-    "-pp": 23.3,
+    "psoe": 47.5,
+    "-psoe": 14.6,
+    "pp": 5.8,
+    "-pp": 18.5,
     "vox": 0.4,
-    "-vox": 12.1
+    "-vox": 13.1
    },
    "odds": {
     "psoe": 20,
@@ -902,23 +902,23 @@
   },
   {
    "day": "2026-10-27",
-   "bigWallets": 1,
-   "bigUsd": 44.54,
+   "bigWallets": 2,
+   "bigUsd": 114.26,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
+    "-psoe": 61,
     "pp": 0,
-    "-pp": 100,
+    "-pp": 39,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 43.1,
-    "-psoe": 9.3,
-    "pp": 41.5,
+    "psoe": 44.6,
+    "-psoe": 6.1,
+    "pp": 42.9,
     "-pp": 0.9,
     "vox": 0,
-    "-vox": 5.3
+    "-vox": 5.5
    },
    "odds": {
     "psoe": 20,
@@ -928,23 +928,23 @@
   },
   {
    "day": "2026-10-28",
-   "bigWallets": 5,
-   "bigUsd": 1908.26,
+   "bigWallets": 7,
+   "bigUsd": 2585.72,
    "bigPct": {
-    "psoe": 10.3,
-    "-psoe": 86,
-    "pp": 2.4,
-    "-pp": 1.3,
-    "vox": 0,
+    "psoe": 22,
+    "-psoe": 68.5,
+    "pp": 1.8,
+    "-pp": 2.8,
+    "vox": 4.9,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 29.3,
-    "-psoe": 16.6,
-    "pp": 20,
-    "-pp": 17,
-    "vox": 1.4,
-    "-vox": 15.7
+    "psoe": 27.3,
+    "-psoe": 16.4,
+    "pp": 21.6,
+    "-pp": 17.8,
+    "vox": 0.1,
+    "-vox": 17
    },
    "odds": {
     "psoe": 15,
@@ -980,23 +980,23 @@
   },
   {
    "day": "2026-10-30",
-   "bigWallets": 3,
-   "bigUsd": 3677.93,
+   "bigWallets": 4,
+   "bigUsd": 4059.48,
    "bigPct": {
-    "psoe": 5.5,
-    "-psoe": 12,
-    "pp": 78.8,
-    "-pp": 3.7,
+    "psoe": 5,
+    "-psoe": 20.2,
+    "pp": 71.4,
+    "-pp": 3.3,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 10.9,
-    "-psoe": 20.3,
-    "pp": 55.9,
-    "-pp": 6.4,
+    "psoe": 11.9,
+    "-psoe": 12.8,
+    "pp": 61.1,
+    "-pp": 7,
     "vox": 0,
-    "-vox": 6.6
+    "-vox": 7.2
    },
    "odds": {
     "psoe": 15,
@@ -1006,8 +1006,8 @@
   },
   {
    "day": "2026-10-31",
-   "bigWallets": 2,
-   "bigUsd": 281.35,
+   "bigWallets": 3,
+   "bigUsd": 281.36,
    "bigPct": {
     "psoe": 98.3,
     "-psoe": 0,
@@ -1032,22 +1032,22 @@
   },
   {
    "day": "2026-11-01",
-   "bigWallets": 1,
-   "bigUsd": 59.64,
+   "bigWallets": 2,
+   "bigUsd": 2414.17,
    "bigPct": {
     "psoe": 0,
     "-psoe": 0,
-    "pp": 50.3,
-    "-pp": 49.7,
+    "pp": 98.8,
+    "-pp": 1.2,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 0.1,
-    "-psoe": 1.3,
-    "pp": 96.9,
-    "-pp": 1.7,
-    "vox": 0,
+    "psoe": 0.3,
+    "-psoe": 6.9,
+    "pp": 83.8,
+    "-pp": 8.8,
+    "vox": 0.2,
     "-vox": 0
    },
    "odds": {
@@ -1058,20 +1058,20 @@
   },
   {
    "day": "2026-11-02",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 1,
+   "bigUsd": 14.15,
    "bigPct": {
     "psoe": 0,
     "-psoe": 0,
-    "pp": 0,
-    "-pp": 0,
+    "pp": 89.1,
+    "-pp": 10.9,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
     "psoe": 2.2,
-    "-psoe": 76.5,
-    "pp": 8.5,
+    "-psoe": 77,
+    "pp": 8,
     "-pp": 12.7,
     "vox": 0,
     "-vox": 0
@@ -1084,21 +1084,21 @@
   },
   {
    "day": "2026-11-03",
-   "bigWallets": 3,
-   "bigUsd": 23.18,
+   "bigWallets": 5,
+   "bigUsd": 517.41,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 14.2,
-    "pp": 85.8,
+    "psoe": 10.6,
+    "-psoe": 85.5,
+    "pp": 3.8,
     "-pp": 0,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 2.9,
-    "-psoe": 38,
-    "pp": 47.5,
-    "-pp": 11.6,
+    "psoe": 1.7,
+    "-psoe": 30.9,
+    "pp": 54.1,
+    "-pp": 13.2,
     "vox": 0,
     "-vox": 0
    },
@@ -1110,21 +1110,21 @@
   },
   {
    "day": "2026-11-04",
-   "bigWallets": 0,
-   "bigUsd": 0,
+   "bigWallets": 2,
+   "bigUsd": 71.97,
    "bigPct": {
-    "psoe": 0,
+    "psoe": 30,
     "-psoe": 0,
-    "pp": 0,
-    "-pp": 0,
+    "pp": 38.4,
+    "-pp": 31.6,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 2.7,
-    "-psoe": 7.7,
-    "pp": 79.1,
-    "-pp": 9.9,
+    "psoe": 2.1,
+    "-psoe": 7.8,
+    "pp": 79.9,
+    "-pp": 9.5,
     "vox": 0.7,
     "-vox": 0
    },
@@ -1162,23 +1162,23 @@
   },
   {
    "day": "2026-11-06",
-   "bigWallets": 1,
-   "bigUsd": 184.24,
+   "bigWallets": 5,
+   "bigUsd": 425.18,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 100,
+    "-psoe": 81.8,
     "pp": 0,
-    "-pp": 0,
+    "-pp": 13.5,
     "vox": 0,
-    "-vox": 0
+    "-vox": 4.7
    },
    "restPct": {
-    "psoe": 8.6,
-    "-psoe": 12.8,
-    "pp": 54.3,
-    "-pp": 7,
+    "psoe": 8.9,
+    "-psoe": 10.5,
+    "pp": 56.5,
+    "-pp": 6.3,
     "vox": 0,
-    "-vox": 17.4
+    "-vox": 17.8
    },
    "odds": {
     "psoe": 7,
@@ -1188,23 +1188,23 @@
   },
   {
    "day": "2026-11-07",
-   "bigWallets": 1,
-   "bigUsd": 186.76,
+   "bigWallets": 6,
+   "bigUsd": 352.23,
    "bigPct": {
-    "psoe": 100,
-    "-psoe": 0,
+    "psoe": 54.8,
+    "-psoe": 11.6,
     "pp": 0,
-    "-pp": 0,
+    "-pp": 17.1,
     "vox": 0,
-    "-vox": 0
+    "-vox": 16.5
    },
    "restPct": {
-    "psoe": 16.2,
-    "-psoe": 20.6,
-    "pp": 11.2,
-    "-pp": 6.8,
+    "psoe": 16.5,
+    "-psoe": 20.5,
+    "pp": 11.5,
+    "-pp": 5.9,
     "vox": 0.1,
-    "-vox": 45.1
+    "-vox": 45.4
    },
    "odds": {
     "psoe": 11,
@@ -1214,8 +1214,8 @@
   },
   {
    "day": "2026-11-08",
-   "bigWallets": 1,
-   "bigUsd": 60.59,
+   "bigWallets": 3,
+   "bigUsd": 103.57,
    "bigPct": {
     "psoe": 0,
     "-psoe": 0,
@@ -1225,12 +1225,12 @@
     "-vox": 0
    },
    "restPct": {
-    "psoe": 22.7,
+    "psoe": 22.8,
     "-psoe": 2.8,
-    "pp": 58.1,
-    "-pp": 4,
+    "pp": 58.5,
+    "-pp": 3.2,
     "vox": 0.3,
-    "-vox": 12.2
+    "-vox": 12.3
    },
    "odds": {
     "psoe": 11,
@@ -1240,23 +1240,23 @@
   },
   {
    "day": "2026-11-09",
-   "bigWallets": 6,
-   "bigUsd": 6953.92,
+   "bigWallets": 12,
+   "bigUsd": 7919.97,
    "bigPct": {
-    "psoe": 27.5,
-    "-psoe": 34.1,
-    "pp": 36.5,
-    "-pp": 2,
+    "psoe": 24.6,
+    "-psoe": 31.8,
+    "pp": 35.4,
+    "-pp": 6.5,
     "vox": 0,
-    "-vox": 0
+    "-vox": 1.8
    },
    "restPct": {
-    "psoe": 23.6,
+    "psoe": 25.2,
     "-psoe": 16.6,
-    "pp": 24.8,
-    "-pp": 28.1,
+    "pp": 24.6,
+    "-pp": 27.3,
     "vox": 0.1,
-    "-vox": 6.9
+    "-vox": 6.2
    },
    "odds": {
     "psoe": 16,
@@ -1266,23 +1266,23 @@
   },
   {
    "day": "2026-11-10",
-   "bigWallets": 3,
-   "bigUsd": 5613.77,
+   "bigWallets": 8,
+   "bigUsd": 6780.59,
    "bigPct": {
-    "psoe": 53.5,
-    "-psoe": 0,
-    "pp": 2.2,
-    "-pp": 44.2,
+    "psoe": 45.2,
+    "-psoe": 11.4,
+    "pp": 1.9,
+    "-pp": 39.1,
     "vox": 0,
-    "-vox": 0
+    "-vox": 2.4
    },
    "restPct": {
-    "psoe": 13.5,
-    "-psoe": 38.5,
-    "pp": 17.8,
-    "-pp": 16.5,
-    "vox": 1.3,
-    "-vox": 12.5
+    "psoe": 14.9,
+    "-psoe": 33.7,
+    "pp": 20.8,
+    "-pp": 16.8,
+    "vox": 1.5,
+    "-vox": 12.3
    },
    "odds": {
     "psoe": 16,
@@ -1292,23 +1292,23 @@
   },
   {
    "day": "2026-11-11",
-   "bigWallets": 1,
-   "bigUsd": 2490.27,
+   "bigWallets": 4,
+   "bigUsd": 3041.24,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 100,
+    "psoe": 11.1,
+    "-psoe": 84.8,
     "pp": 0,
     "-pp": 0,
-    "vox": 0,
-    "-vox": 0
+    "vox": 0.7,
+    "-vox": 3.5
    },
    "restPct": {
-    "psoe": 13.2,
-    "-psoe": 34.6,
-    "pp": 40.2,
-    "-pp": 3.7,
-    "vox": 0.5,
-    "-vox": 7.7
+    "psoe": 6.1,
+    "-psoe": 37.3,
+    "pp": 46.1,
+    "-pp": 4.3,
+    "vox": 0.1,
+    "-vox": 6
    },
    "odds": {
     "psoe": 16,
@@ -1318,23 +1318,23 @@
   },
   {
    "day": "2026-11-12",
-   "bigWallets": 4,
-   "bigUsd": 5262,
+   "bigWallets": 8,
+   "bigUsd": 8475.95,
    "bigPct": {
-    "psoe": 47.5,
-    "-psoe": 0,
-    "pp": 18,
-    "-pp": 34.4,
+    "psoe": 34.5,
+    "-psoe": 0.1,
+    "pp": 11.2,
+    "-pp": 26.3,
     "vox": 0,
-    "-vox": 0
+    "-vox": 27.9
    },
    "restPct": {
-    "psoe": 23.7,
-    "-psoe": 6,
-    "pp": 9.5,
-    "-pp": 23.5,
-    "vox": 1.6,
-    "-vox": 35.8
+    "psoe": 27.3,
+    "-psoe": 7.9,
+    "pp": 12.8,
+    "-pp": 27.1,
+    "vox": 2.1,
+    "-vox": 22.7
    },
    "odds": {
     "psoe": 19,
@@ -1344,23 +1344,23 @@
   },
   {
    "day": "2026-11-13",
-   "bigWallets": 2,
-   "bigUsd": 406.22,
+   "bigWallets": 5,
+   "bigUsd": 2494.47,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
-    "pp": 20.7,
-    "-pp": 79.3,
-    "vox": 0,
-    "-vox": 0
+    "-psoe": 26,
+    "pp": 3.4,
+    "-pp": 16.3,
+    "vox": 0.8,
+    "-vox": 53.5
    },
    "restPct": {
-    "psoe": 6.8,
-    "-psoe": 20.2,
-    "pp": 27.5,
-    "-pp": 10.7,
-    "vox": 0.2,
-    "-vox": 34.5
+    "psoe": 9.2,
+    "-psoe": 16.5,
+    "pp": 36.9,
+    "-pp": 12.9,
+    "vox": 0,
+    "-vox": 24.5
    },
    "odds": {
     "psoe": 17,
@@ -1370,23 +1370,23 @@
   },
   {
    "day": "2026-11-14",
-   "bigWallets": 4,
-   "bigUsd": 4601.29,
+   "bigWallets": 8,
+   "bigUsd": 5589.25,
    "bigPct": {
-    "psoe": 5.7,
-    "-psoe": 12.9,
+    "psoe": 7.8,
+    "-psoe": 23.1,
     "pp": 0,
-    "-pp": 81.4,
-    "vox": 0,
-    "-vox": 0
+    "-pp": 67.9,
+    "vox": 0.1,
+    "-vox": 1.1
    },
    "restPct": {
-    "psoe": 12.9,
-    "-psoe": 20.9,
-    "pp": 44.6,
-    "-pp": 8.1,
-    "vox": 0.1,
-    "-vox": 13.5
+    "psoe": 12.3,
+    "-psoe": 14.1,
+    "pp": 50.6,
+    "-pp": 8.5,
+    "vox": 0,
+    "-vox": 14.4
    },
    "odds": {
     "psoe": 18,
@@ -1396,23 +1396,23 @@
   },
   {
    "day": "2026-11-15",
-   "bigWallets": 1,
-   "bigUsd": 580.01,
+   "bigWallets": 2,
+   "bigUsd": 657.41,
    "bigPct": {
-    "psoe": 65.5,
+    "psoe": 63.2,
     "-psoe": 0,
     "pp": 0,
-    "-pp": 34.5,
+    "-pp": 36.8,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 26.9,
-    "-psoe": 3.8,
-    "pp": 34.3,
-    "-pp": 18.3,
-    "vox": 9.5,
-    "-vox": 7
+    "psoe": 26.4,
+    "-psoe": 3.9,
+    "pp": 35.2,
+    "-pp": 17.4,
+    "vox": 9.8,
+    "-vox": 7.2
    },
    "odds": {
     "psoe": 19,
@@ -1422,23 +1422,23 @@
   },
   {
    "day": "2026-11-16",
-   "bigWallets": 3,
-   "bigUsd": 4509.38,
+   "bigWallets": 5,
+   "bigUsd": 5945.2,
    "bigPct": {
-    "psoe": 0,
+    "psoe": 20.6,
     "-psoe": 0,
     "pp": 0,
-    "-pp": 100,
+    "-pp": 79.3,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 41.4,
-    "-psoe": 1.8,
-    "pp": 7.1,
-    "-pp": 17.4,
+    "psoe": 33.4,
+    "-psoe": 2.1,
+    "pp": 8.4,
+    "-pp": 17.9,
     "vox": 0.1,
-    "-vox": 32.3
+    "-vox": 38.1
    },
    "odds": {
     "psoe": 25,
@@ -1448,23 +1448,23 @@
   },
   {
    "day": "2026-11-17",
-   "bigWallets": 4,
-   "bigUsd": 3062.19,
+   "bigWallets": 8,
+   "bigUsd": 4123.44,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 12.3,
-    "pp": 87.7,
-    "-pp": 0,
+    "psoe": 7.9,
+    "-psoe": 9.1,
+    "pp": 65.1,
+    "-pp": 17.9,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 7.4,
-    "-psoe": 13.5,
-    "pp": 43.4,
-    "-pp": 8,
-    "vox": 17,
-    "-vox": 10.7
+    "psoe": 5,
+    "-psoe": 14.9,
+    "pp": 47.9,
+    "-pp": 1.7,
+    "vox": 18.7,
+    "-vox": 11.8
    },
    "odds": {
     "psoe": 25,
@@ -1474,23 +1474,23 @@
   },
   {
    "day": "2026-11-18",
-   "bigWallets": 4,
-   "bigUsd": 2659.87,
+   "bigWallets": 7,
+   "bigUsd": 5738.82,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 3.5,
-    "pp": 87.4,
-    "-pp": 9,
+    "psoe": 11,
+    "-psoe": 1.9,
+    "pp": 40.6,
+    "-pp": 46.3,
     "vox": 0,
-    "-vox": 0
+    "-vox": 0.3
    },
    "restPct": {
-    "psoe": 7.1,
-    "-psoe": 23.1,
-    "pp": 35.8,
-    "-pp": 33.8,
+    "psoe": 1.6,
+    "-psoe": 32.5,
+    "pp": 50.6,
+    "-pp": 15.3,
     "vox": 0,
-    "-vox": 0.2
+    "-vox": 0
    },
    "odds": {
     "psoe": 21,
@@ -1500,23 +1500,23 @@
   },
   {
    "day": "2026-11-19",
-   "bigWallets": 4,
-   "bigUsd": 13301.09,
+   "bigWallets": 9,
+   "bigUsd": 15066.01,
    "bigPct": {
-    "psoe": 0.8,
-    "-psoe": 27.6,
-    "pp": 71.6,
-    "-pp": 0,
+    "psoe": 3.8,
+    "-psoe": 25,
+    "pp": 63.2,
+    "-pp": 4.2,
     "vox": 0,
-    "-vox": 0
+    "-vox": 3.9
    },
    "restPct": {
-    "psoe": 24.9,
-    "-psoe": 38.6,
-    "pp": 11.5,
-    "-pp": 12,
-    "vox": 0.5,
-    "-vox": 12.5
+    "psoe": 24.8,
+    "-psoe": 42.8,
+    "pp": 12.9,
+    "-pp": 9,
+    "vox": 0.6,
+    "-vox": 9.9
    },
    "odds": {
     "psoe": 21.5,
@@ -1526,23 +1526,23 @@
   },
   {
    "day": "2026-11-20",
-   "bigWallets": 4,
-   "bigUsd": 7056.53,
+   "bigWallets": 10,
+   "bigUsd": 9727.46,
    "bigPct": {
-    "psoe": 48.5,
-    "-psoe": 3.9,
-    "pp": 28.4,
-    "-pp": 19.2,
+    "psoe": 40.2,
+    "-psoe": 15.1,
+    "pp": 20.6,
+    "-pp": 24,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 20.7,
-    "-psoe": 20.1,
-    "pp": 32.8,
-    "-pp": 17.1,
-    "vox": 0.2,
-    "-vox": 9.1
+    "psoe": 21.6,
+    "-psoe": 9.8,
+    "pp": 46.5,
+    "-pp": 8.9,
+    "vox": 0.3,
+    "-vox": 12.8
    },
    "odds": {
     "psoe": 24.5,
@@ -1552,23 +1552,23 @@
   },
   {
    "day": "2026-11-21",
-   "bigWallets": 6,
-   "bigUsd": 7778.58,
+   "bigWallets": 10,
+   "bigUsd": 11265.85,
    "bigPct": {
-    "psoe": 0,
-    "-psoe": 7.1,
-    "pp": 17.4,
-    "-pp": 75.5,
+    "psoe": 23,
+    "-psoe": 5.9,
+    "pp": 12,
+    "-pp": 57.7,
     "vox": 0,
-    "-vox": 0
+    "-vox": 1.4
    },
    "restPct": {
-    "psoe": 23.5,
-    "-psoe": 15.2,
-    "pp": 36.5,
-    "-pp": 15.2,
+    "psoe": 8.6,
+    "-psoe": 18.7,
+    "pp": 47.2,
+    "-pp": 14.4,
     "vox": 0,
-    "-vox": 9.6
+    "-vox": 11.1
    },
    "odds": {
     "psoe": 27.5,
@@ -1578,23 +1578,23 @@
   },
   {
    "day": "2026-11-22",
-   "bigWallets": 5,
-   "bigUsd": 4891.5,
+   "bigWallets": 9,
+   "bigUsd": 6675.24,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 3.1,
-    "pp": 75.7,
-    "-pp": 21.2,
+    "-psoe": 5.1,
+    "pp": 78.1,
+    "-pp": 15.5,
     "vox": 0,
-    "-vox": 0
+    "-vox": 1.2
    },
    "restPct": {
-    "psoe": 2.2,
+    "psoe": 2.5,
     "-psoe": 10.6,
-    "pp": 63.1,
-    "-pp": 20.3,
+    "pp": 60.8,
+    "-pp": 22.4,
     "vox": 0,
-    "-vox": 3.8
+    "-vox": 3.7
    },
    "odds": {
     "psoe": 25.5,
@@ -1604,23 +1604,23 @@
   },
   {
    "day": "2026-11-23",
-   "bigWallets": 5,
-   "bigUsd": 6832.7,
+   "bigWallets": 7,
+   "bigUsd": 8420.57,
    "bigPct": {
-    "psoe": 19.6,
-    "-psoe": 36.6,
-    "pp": 43.6,
-    "-pp": 0.2,
+    "psoe": 24.2,
+    "-psoe": 37.9,
+    "pp": 35.4,
+    "-pp": 0.1,
     "vox": 0,
-    "-vox": 0
+    "-vox": 2.4
    },
    "restPct": {
-    "psoe": 17.4,
-    "-psoe": 14.3,
-    "pp": 48.4,
-    "-pp": 14.6,
+    "psoe": 12.8,
+    "-psoe": 9.4,
+    "pp": 56.6,
+    "-pp": 17.1,
     "vox": 0.2,
-    "-vox": 5.2
+    "-vox": 3.9
    },
    "odds": {
     "psoe": 23.5,
@@ -1630,21 +1630,21 @@
   },
   {
    "day": "2026-11-24",
-   "bigWallets": 2,
-   "bigUsd": 8232.34,
+   "bigWallets": 3,
+   "bigUsd": 8334.18,
    "bigPct": {
     "psoe": 0,
-    "-psoe": 0,
+    "-psoe": 1.2,
     "pp": 0,
-    "-pp": 100,
+    "-pp": 98.8,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 28.7,
-    "-psoe": 3.2,
-    "pp": 32.4,
-    "-pp": 35.5,
+    "psoe": 28.8,
+    "-psoe": 2.7,
+    "pp": 32.6,
+    "-pp": 35.7,
     "vox": 0.1,
     "-vox": 0.1
    },
@@ -1656,23 +1656,23 @@
   },
   {
    "day": "2026-11-25",
-   "bigWallets": 4,
-   "bigUsd": 2842.84,
+   "bigWallets": 6,
+   "bigUsd": 3127.12,
    "bigPct": {
-    "psoe": 28.8,
-    "-psoe": 35.2,
-    "pp": 35.2,
-    "-pp": 0.9,
+    "psoe": 26.3,
+    "-psoe": 32.9,
+    "pp": 32,
+    "-pp": 2.4,
     "vox": 0,
-    "-vox": 0
+    "-vox": 6.4
    },
    "restPct": {
-    "psoe": 14.4,
-    "-psoe": 16.4,
-    "pp": 41.1,
-    "-pp": 22.3,
+    "psoe": 14.8,
+    "-psoe": 16.6,
+    "pp": 42.2,
+    "-pp": 22.5,
     "vox": 0.3,
-    "-vox": 5.4
+    "-vox": 3.6
    },
    "odds": {
     "psoe": 24.5,
@@ -1682,12 +1682,12 @@
   },
   {
    "day": "2026-11-26",
-   "bigWallets": 7,
-   "bigUsd": 36378.05,
+   "bigWallets": 8,
+   "bigUsd": 36393.39,
    "bigPct": {
     "psoe": 17.6,
     "-psoe": 30.3,
-    "pp": 44.4,
+    "pp": 44.3,
     "-pp": 7.8,
     "vox": 0,
     "-vox": 0
@@ -1708,23 +1708,23 @@
   },
   {
    "day": "2026-11-27",
-   "bigWallets": 13,
-   "bigUsd": 68730.76,
+   "bigWallets": 15,
+   "bigUsd": 71819.58,
    "bigPct": {
-    "psoe": 11.9,
-    "-psoe": 38.7,
-    "pp": 29.6,
-    "-pp": 19.8,
+    "psoe": 11.4,
+    "-psoe": 41.3,
+    "pp": 28.3,
+    "-pp": 19.1,
     "vox": 0,
     "-vox": 0
    },
    "restPct": {
-    "psoe": 15.9,
-    "-psoe": 14.5,
-    "pp": 60.3,
-    "-pp": 7.7,
+    "psoe": 17.7,
+    "-psoe": 5.2,
+    "pp": 67,
+    "-pp": 8.4,
     "vox": 0.1,
-    "-vox": 1.4
+    "-vox": 1.6
    },
    "odds": {
     "psoe": 26.5,
@@ -1734,23 +1734,23 @@
   },
   {
    "day": "2026-11-28",
-   "bigWallets": 21,
-   "bigUsd": 177073.03,
+   "bigWallets": 28,
+   "bigUsd": 180585.59,
    "bigPct": {
-    "psoe": 26.6,
-    "-psoe": 13.7,
-    "pp": 49,
-    "-pp": 9.3,
+    "psoe": 26,
+    "-psoe": 14.5,
+    "pp": 48.1,
+    "-pp": 9.4,
     "vox": 0,
-    "-vox": 1.5
+    "-vox": 2
    },
    "restPct": {
-    "psoe": 11.4,
-    "-psoe": 19.6,
-    "pp": 50.9,
+    "psoe": 12.1,
+    "-psoe": 17.5,
+    "pp": 53.8,
     "-pp": 12.5,
     "vox": 0.5,
-    "-vox": 5
+    "-vox": 3.7
    },
    "odds": {
     "psoe": 26.5,
@@ -1760,194 +1760,185 @@
   },
   {
    "day": "2026-11-29",
-   "bigWallets": 22,
-   "bigUsd": 115272.83,
+   "bigWallets": 54,
+   "bigUsd": 420242.55,
    "bigPct": {
-    "psoe": 5.9,
-    "-psoe": 23.4,
-    "pp": 48.4,
-    "-pp": 17,
+    "psoe": 5.8,
+    "-psoe": 19.1,
+    "pp": 61.1,
+    "-pp": 11.2,
     "vox": 0,
-    "-vox": 5.4
+    "-vox": 2.8
    },
    "restPct": {
-    "psoe": 10.8,
-    "-psoe": 10.3,
-    "pp": 62.2,
-    "-pp": 9.8,
-    "vox": 0,
-    "-vox": 6.9
+    "psoe": 11.5,
+    "-psoe": 16.3,
+    "pp": 53.6,
+    "-pp": 11.1,
+    "vox": 0.4,
+    "-vox": 7
    },
    "odds": {
-    "psoe": 29.5,
-    "pp": 72.5,
-    "vox": 0.3
+    "psoe": 20.5,
+    "pp": 80.5,
+    "vox": 0.1
    }
   }
  ],
  "brazil": [
   {
    "label": "Todas",
-   "withHistory": 193,
-   "inBrazil": 58,
-   "lula": 1005295.13,
-   "flavio": 1178460.27,
-   "inBrazilPct": 30.1,
-   "flavioPct": 54
+   "withHistory": 218,
+   "inBrazil": 67,
+   "lula": 1394435.86,
+   "flavio": 1494327.24,
+   "inBrazilPct": 30.7,
+   "flavioPct": 51.7
   },
   {
    "label": "Varios lados",
-   "withHistory": 54,
-   "inBrazil": 17,
-   "lula": 331715.71,
-   "flavio": 591375.54,
-   "inBrazilPct": 31.5,
-   "flavioPct": 64.1
+   "withHistory": 58,
+   "inBrazil": 21,
+   "lula": 472377.22,
+   "flavio": 615768.57,
+   "inBrazilPct": 36.2,
+   "flavioPct": 56.6
   },
   {
    "label": "Sobre todo a favor del PP",
-   "withHistory": 82,
+   "withHistory": 89,
    "inBrazil": 24,
-   "lula": 45450.86,
-   "flavio": 63039.54,
-   "inBrazilPct": 29.3,
-   "flavioPct": 58.1
+   "lula": 252003.33,
+   "flavio": 298452.08,
+   "inBrazilPct": 27,
+   "flavioPct": 54.2
   },
   {
    "label": "Bloque derecho (PP, Vox o contra el PSOE)",
-   "withHistory": 114,
-   "inBrazil": 33,
-   "lula": 256065.29,
-   "flavio": 521828.05,
-   "inBrazilPct": 28.9,
-   "flavioPct": 67.1
+   "withHistory": 133,
+   "inBrazil": 37,
+   "lula": 442219.68,
+   "flavio": 739394.3,
+   "inBrazilPct": 27.8,
+   "flavioPct": 62.6
   },
   {
    "label": "Sobre todo en contra del PSOE",
-   "withHistory": 13,
-   "inBrazil": 5,
-   "lula": 169376.54,
-   "flavio": 415018.43,
-   "inBrazilPct": 38.5,
-   "flavioPct": 71
+   "withHistory": 27,
+   "inBrazil": 10,
+   "lula": 189936.44,
+   "flavio": 438753.98,
+   "inBrazilPct": 37,
+   "flavioPct": 69.8
   },
   {
    "label": "Sobre todo en contra del PP",
-   "withHistory": 10,
-   "inBrazil": 6,
-   "lula": 72344.72,
-   "flavio": 62517.74,
-   "inBrazilPct": 60,
-   "flavioPct": 46.4
+   "withHistory": 8,
+   "inBrazil": 2,
+   "lula": 63831.73,
+   "flavio": 56989.38,
+   "inBrazilPct": 25,
+   "flavioPct": 47.2
   },
   {
    "label": "Bloque izquierdo (PSOE o contra el PP)",
-   "withHistory": 34,
-   "inBrazil": 10,
-   "lula": 89799.09,
-   "flavio": 78916.45,
-   "inBrazilPct": 29.4,
-   "flavioPct": 46.8
+   "withHistory": 43,
+   "inBrazil": 12,
+   "lula": 223655.55,
+   "flavio": 128843.11,
+   "inBrazilPct": 27.9,
+   "flavioPct": 36.6
   },
   {
    "label": "Sobre todo a favor del PSOE",
-   "withHistory": 20,
-   "inBrazil": 3,
-   "lula": 48.58,
-   "flavio": 132.3,
-   "inBrazilPct": 15,
-   "flavioPct": 73.1
+   "withHistory": 30,
+   "inBrazil": 8,
+   "lula": 29905.52,
+   "flavio": 37962.51,
+   "inBrazilPct": 26.7,
+   "flavioPct": 55.9
   },
   {
    "label": "Sobre todo en contra de Vox",
-   "withHistory": 9,
-   "inBrazil": 2,
-   "lula": 386348.61,
-   "flavio": 46370.53,
-   "inBrazilPct": 22.2,
-   "flavioPct": 10.7
-  },
-  {
-   "label": "Sobre todo a favor de Vox",
-   "withHistory": 5,
+   "withHistory": 4,
    "inBrazil": 1,
-   "lula": 10.11,
-   "flavio": 6.19,
-   "inBrazilPct": 20,
-   "flavioPct": 38
+   "lula": 386328.62,
+   "flavio": 46344.95,
+   "inBrazilPct": 25,
+   "flavioPct": 10.7
   }
  ],
  "aheadOfSwings": {
-  "swings": 21,
-  "withBigMoneyAhead": 9,
-  "usdSameDirection": 371.26,
-  "usdOpposite": 3287.6
+  "swings": 23,
+  "withBigMoneyAhead": 12,
+  "usdSameDirection": 41883.4,
+  "usdOpposite": 186700.53
  },
  "timezones": {
   "big": {
-   "estimated": 25,
-   "unclear": 18,
+   "estimated": 40,
+   "unclear": 28,
    "regions": [
     {
      "region": "UTC−1 a +3 (Europa, incluida España, y África)",
+     "wallets": 14,
+     "pct": 35
+    },
+    {
+     "region": "UTC−5 a −2 (este de EE. UU., Canadá, Brasil, resto de Sudamérica)",
      "wallets": 7,
-     "pct": 28
+     "pct": 17.5
+    },
+    {
+     "region": "otros husos",
+     "wallets": 6,
+     "pct": 15
     },
     {
      "region": "UTC+4 a +6 (Golfo, Asia Central, India)",
      "wallets": 5,
-     "pct": 20
-    },
-    {
-     "region": "otros husos",
-     "wallets": 5,
-     "pct": 20
-    },
-    {
-     "region": "UTC−5 a −2 (este de EE. UU., Canadá, Brasil, resto de Sudamérica)",
-     "wallets": 4,
-     "pct": 16
+     "pct": 12.5
     },
     {
      "region": "UTC+7 a +10 (Sudeste y Este de Asia, Australia)",
-     "wallets": 3,
-     "pct": 12
+     "wallets": 4,
+     "pct": 10
+    },
+    {
+     "region": "UTC−8 a −6 (costa oeste y centro de EE. UU., México)",
+     "wallets": 4,
+     "pct": 10
     }
    ]
   },
   "baseline": {
-   "estimated": 96,
-   "unclear": 54,
+   "estimated": 86,
+   "unclear": 64,
    "regions": [
     {
      "region": "UTC−1 a +3 (Europa, incluida España, y África)",
-     "wallets": 51,
-     "pct": 53.1
+     "wallets": 52,
+     "pct": 60.5
     },
     {
      "region": "UTC−5 a −2 (este de EE. UU., Canadá, Brasil, resto de Sudamérica)",
-     "wallets": 19,
-     "pct": 19.8
-    },
-    {
-     "region": "UTC+7 a +10 (Sudeste y Este de Asia, Australia)",
      "wallets": 10,
-     "pct": 10.4
-    },
-    {
-     "region": "UTC+4 a +6 (Golfo, Asia Central, India)",
-     "wallets": 8,
-     "pct": 8.3
+     "pct": 11.6
     },
     {
      "region": "UTC−8 a −6 (costa oeste y centro de EE. UU., México)",
-     "wallets": 5,
-     "pct": 5.2
+     "wallets": 9,
+     "pct": 10.5
     },
     {
-     "region": "otros husos",
-     "wallets": 3,
-     "pct": 3.1
+     "region": "UTC+4 a +6 (Golfo, Asia Central, India)",
+     "wallets": 7,
+     "pct": 8.1
+    },
+    {
+     "region": "UTC+7 a +10 (Sudeste y Este de Asia, Australia)",
+     "wallets": 6,
+     "pct": 7
     }
    ]
   }
@@ -1955,552 +1946,560 @@
  "walletAge": [
   {
    "age": "menos de 1 día",
-   "wallets": 12,
-   "pct": 27.9,
-   "usd": 117318.75
+   "wallets": 23,
+   "pct": 33.8,
+   "usd": 226786.1
   },
   {
    "age": "1 a 7 días",
-   "wallets": 4,
-   "pct": 9.3,
-   "usd": 20178.31
+   "wallets": 5,
+   "pct": 7.4,
+   "usd": 53728.85
   },
   {
    "age": "1 a 4 semanas",
-   "wallets": 5,
-   "pct": 11.6,
-   "usd": 85701.77
+   "wallets": 7,
+   "pct": 10.3,
+   "usd": 117108
   },
   {
    "age": "1 a 6 meses",
-   "wallets": 10,
-   "pct": 23.3,
-   "usd": 116662.91
+   "wallets": 18,
+   "pct": 26.5,
+   "usd": 246943.42
   },
   {
    "age": "más de 6 meses",
-   "wallets": 12,
-   "pct": 27.9,
-   "usd": 170599.64
+   "wallets": 15,
+   "pct": 22.1,
+   "usd": 213304.82
   }
  ],
  "otherMarkets": {
   "big": {
-   "withHistory": 43,
-   "onlyThisMarket": 1,
-   "onlyThisMarketPct": 2.3,
+   "withHistory": 68,
+   "onlyThisMarket": 4,
+   "onlyThisMarketPct": 5.9,
    "areas": [
     {
+     "area": "Otros",
+     "wallets": 56,
+     "walletsPct": 82.4,
+     "usd": 7698337
+    },
+    {
      "area": "Política de EE. UU.",
-     "wallets": 37,
-     "walletsPct": 86,
-     "usd": 5838530.12
+     "wallets": 55,
+     "walletsPct": 80.9,
+     "usd": 7439381.04
     },
     {
      "area": "Guerra y geopolítica",
-     "wallets": 35,
-     "walletsPct": 81.4,
-     "usd": 11380073.98
-    },
-    {
-     "area": "Otros",
-     "wallets": 35,
-     "walletsPct": 81.4,
-     "usd": 5487027.24
+     "wallets": 53,
+     "walletsPct": 77.9,
+     "usd": 13577343.28
     },
     {
      "area": "España",
-     "wallets": 32,
-     "walletsPct": 74.4,
-     "usd": 604192.46
+     "wallets": 49,
+     "walletsPct": 72.1,
+     "usd": 928190.18
     },
     {
      "area": "Deporte",
-     "wallets": 30,
-     "walletsPct": 69.8,
-     "usd": 3130751.2
+     "wallets": 45,
+     "walletsPct": 66.2,
+     "usd": 6596724.05
     },
     {
      "area": "Cripto",
-     "wallets": 27,
-     "walletsPct": 62.8,
-     "usd": 846651.95
+     "wallets": 44,
+     "walletsPct": 64.7,
+     "usd": 1045724.82
     },
     {
      "area": "Otras elecciones",
-     "wallets": 25,
-     "walletsPct": 58.1,
-     "usd": 911281.92
+     "wallets": 39,
+     "walletsPct": 57.4,
+     "usd": 1190751.77
     },
     {
      "area": "Economía",
-     "wallets": 23,
-     "walletsPct": 53.5,
-     "usd": 3188897.46
-    },
-    {
-     "area": "Otras elecciones europeas",
-     "wallets": 23,
-     "walletsPct": 53.5,
-     "usd": 338434.78
+     "wallets": 37,
+     "walletsPct": 54.4,
+     "usd": 3893388.73
     },
     {
      "area": "Brasil",
-     "wallets": 22,
-     "walletsPct": 51.2,
-     "usd": 2283300.14
+     "wallets": 36,
+     "walletsPct": 52.9,
+     "usd": 2954143.16
     },
     {
      "area": "Cultura y tecnología",
-     "wallets": 20,
-     "walletsPct": 46.5,
-     "usd": 231496.71
+     "wallets": 36,
+     "walletsPct": 52.9,
+     "usd": 983194.71
+    },
+    {
+     "area": "Otras elecciones europeas",
+     "wallets": 36,
+     "walletsPct": 52.9,
+     "usd": 451979.37
     }
    ],
    "events": [
     {
      "title": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
      "area": "España",
-     "wallets": 21,
-     "usd": 249763.35
+     "wallets": 30,
+     "usd": 312426.86
     },
     {
      "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
      "area": "Política de EE. UU.",
-     "wallets": 19,
-     "usd": 601229.11
+     "wallets": 27,
+     "usd": 722140.5
     },
     {
      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
      "area": "Guerra y geopolítica",
-     "wallets": 16,
-     "usd": 750963.67
-    },
-    {
-     "title": "Will Su Chiao-hui win the next New Taipei Mayor election?",
-     "area": "Política de EE. UU.",
-     "wallets": 14,
-     "usd": 101327.59
-    },
-    {
-     "title": "Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election?",
-     "area": "Brasil",
-     "wallets": 13,
-     "usd": 1721031.48
-    },
-    {
-     "title": "US announces end of Iranian blockade by December 31, 2026?",
-     "area": "Guerra y geopolítica",
-     "wallets": 13,
-     "usd": 475426.03
-    },
-    {
-     "title": "Jensen Huang announced resignation or removal by December 31, 2026?",
-     "area": "Otros",
-     "wallets": 12,
-     "usd": 561320.63
-    },
-    {
-     "title": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
-     "area": "Otros",
-     "wallets": 11,
-     "usd": 824341.1
-    },
-    {
-     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-     "area": "Economía",
-     "wallets": 11,
-     "usd": 449329.3
-    },
-    {
-     "title": "US x Iran ceasefire continues through September 25?",
-     "area": "Guerra y geopolítica",
-     "wallets": 10,
-     "usd": 1023200.64
+     "wallets": 25,
+     "usd": 919699.53
     },
     {
      "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
      "area": "Otras elecciones",
-     "wallets": 10,
-     "usd": 191856.52
+     "wallets": 23,
+     "usd": 239700.07
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+     "area": "Economía",
+     "wallets": 20,
+     "usd": 715989.12
+    },
+    {
+     "title": "Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election?",
+     "area": "Brasil",
+     "wallets": 19,
+     "usd": 2151103.63
+    },
+    {
+     "title": "US announces end of Iranian blockade by December 31, 2026?",
+     "area": "Guerra y geopolítica",
+     "wallets": 19,
+     "usd": 698628.23
+    },
+    {
+     "title": "Jensen Huang announced resignation or removal by December 31, 2026?",
+     "area": "Otros",
+     "wallets": 18,
+     "usd": 726890.38
+    },
+    {
+     "title": "Will Su Chiao-hui win the next New Taipei Mayor election?",
+     "area": "Política de EE. UU.",
+     "wallets": 17,
+     "usd": 105317.79
+    },
+    {
+     "title": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
+     "area": "Otros",
+     "wallets": 16,
+     "usd": 857123.16
     },
     {
      "title": "Pete Hegseth out as Secretary of Defense by December 31?",
      "area": "Cripto",
-     "wallets": 10,
-     "usd": 124003.7
-    },
-    {
-     "title": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-     "area": "Guerra y geopolítica",
-     "wallets": 10,
-     "usd": 87357.43
-    },
-    {
-     "title": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-     "area": "Guerra y geopolítica",
-     "wallets": 10,
-     "usd": 58366.53
-    },
-    {
-     "title": "Will Ko Chih-en win the next Kaohsiung Mayor election?",
-     "area": "Política de EE. UU.",
-     "wallets": 10,
-     "usd": 20587.01
-    },
-    {
-     "title": "Yokohama: Rio Noguchi vs Maximus Jones AND Counter-Strike: Sökerorg vs Lunacy Team (BO3) - CCT Europe Closed Qualifier: Series #15 Play-In AND Ankara: Kenta Miyoshi vs Jannik Maute AND Yokohama: Constantin Bittoun Kouzmine vs Yusuke Takahashi",
-     "area": "Guerra y geopolítica",
-     "wallets": 10,
-     "usd": 18808.17
-    },
-    {
-     "title": "Will Argentina win the 2026 FIFA World Cup?",
-     "area": "Deporte",
-     "wallets": 9,
-     "usd": 51164.67
-    },
-    {
-     "title": "Israel x Iran ceasefire continues through November 13?",
-     "area": "Guerra y geopolítica",
-     "wallets": 8,
-     "usd": 2471661.37
-    },
-    {
-     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
-     "area": "Política de EE. UU.",
-     "wallets": 8,
-     "usd": 342809.42
-    },
-    {
-     "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-     "area": "Cultura y tecnología",
-     "wallets": 8,
-     "usd": 40418.95
-    },
-    {
-     "title": "Will PSOE win 108-113 seats in the 2026 Spanish general election?",
-     "area": "España",
-     "wallets": 8,
-     "usd": 8996.32
-    },
-    {
-     "title": "Will the U.S. invade Iran before 2027?",
-     "area": "Guerra y geopolítica",
-     "wallets": 7,
-     "usd": 1265894.68
+     "wallets": 16,
+     "usd": 140352.58
     },
     {
      "title": "2026 Balance of Power: R Senate, R House",
      "area": "Política de EE. UU.",
-     "wallets": 7,
-     "usd": 503174.53
+     "wallets": 15,
+     "usd": 806089.95
+    },
+    {
+     "title": "Yokohama: Rio Noguchi vs Maximus Jones AND Counter-Strike: Sökerorg vs Lunacy Team (BO3) - CCT Europe Closed Qualifier: Series #15 Play-In AND Ankara: Kenta Miyoshi vs Jannik Maute AND Yokohama: Constantin Bittoun Kouzmine vs Yusuke Takahashi",
+     "area": "Guerra y geopolítica",
+     "wallets": 15,
+     "usd": 176542.72
+    },
+    {
+     "title": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+     "area": "Guerra y geopolítica",
+     "wallets": 15,
+     "usd": 92114.31
+    },
+    {
+     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
+     "area": "Política de EE. UU.",
+     "wallets": 14,
+     "usd": 394190.94
+    },
+    {
+     "title": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
+     "area": "Guerra y geopolítica",
+     "wallets": 14,
+     "usd": 59826.52
+    },
+    {
+     "title": "US x Iran ceasefire continues through September 25?",
+     "area": "Guerra y geopolítica",
+     "wallets": 13,
+     "usd": 1123536.92
+    },
+    {
+     "title": "Will Marine Le Pen win the 2027 French presidential election?",
+     "area": "Otras elecciones europeas",
+     "wallets": 13,
+     "usd": 198036.31
+    },
+    {
+     "title": "Will Ko Chih-en win the next Kaohsiung Mayor election?",
+     "area": "Política de EE. UU.",
+     "wallets": 13,
+     "usd": 24807.24
+    },
+    {
+     "title": "Israel x Iran ceasefire continues through November 13?",
+     "area": "Guerra y geopolítica",
+     "wallets": 12,
+     "usd": 2860799.67
+    },
+    {
+     "title": "Will the U.S. invade Iran before 2027?",
+     "area": "Guerra y geopolítica",
+     "wallets": 12,
+     "usd": 1289282.04
     },
     {
      "title": "Will Republicans lose the Alaska, Iowa, Kansas, Maine, Michigan, Ohio, and Texas Senate seats?",
      "area": "Política de EE. UU.",
-     "wallets": 7,
-     "usd": 467877.78
+     "wallets": 12,
+     "usd": 518316.06
     },
     {
-     "title": "Will Labour Party win the most seats in the New Zealand House of Representatives in the 2026 New Zealand legislative election?",
+     "title": "Iran full airspace closure by September 30?",
+     "area": "Guerra y geopolítica",
+     "wallets": 12,
+     "usd": 109267.27
+    },
+    {
+     "title": "Will the Democrats win the Florida governor race in 2026?",
      "area": "Política de EE. UU.",
-     "wallets": 7,
-     "usd": 287568.33
+     "wallets": 12,
+     "usd": 106837.95
+    },
+    {
+     "title": "Will Anthropic's market cap be less than $1.25T at market close on IPO day?",
+     "area": "Guerra y geopolítica",
+     "wallets": 12,
+     "usd": 105385.1
     }
    ]
   },
   "baseline": {
    "withHistory": 150,
-   "onlyThisMarket": 5,
-   "onlyThisMarketPct": 3.3,
+   "onlyThisMarket": 3,
+   "onlyThisMarketPct": 2,
    "areas": [
     {
-     "area": "Guerra y geopolítica",
-     "wallets": 129,
-     "walletsPct": 86,
-     "usd": 1056951.99
-    },
-    {
      "area": "Otros",
-     "wallets": 125,
-     "walletsPct": 83.3,
-     "usd": 1258253.46
+     "wallets": 123,
+     "walletsPct": 82,
+     "usd": 1528913.56
     },
     {
      "area": "Política de EE. UU.",
-     "wallets": 122,
-     "walletsPct": 81.3,
-     "usd": 869869.25
+     "wallets": 118,
+     "walletsPct": 78.7,
+     "usd": 1077362.06
+    },
+    {
+     "area": "Guerra y geopolítica",
+     "wallets": 116,
+     "walletsPct": 77.3,
+     "usd": 815430.9
     },
     {
      "area": "Deporte",
-     "wallets": 120,
-     "walletsPct": 80,
-     "usd": 2812763.74
+     "wallets": 107,
+     "walletsPct": 71.3,
+     "usd": 3333197.35
     },
     {
      "area": "España",
-     "wallets": 109,
-     "walletsPct": 72.7,
-     "usd": 199861.17
-    },
-    {
-     "area": "Otras elecciones europeas",
-     "wallets": 96,
-     "walletsPct": 64,
-     "usd": 250103.46
-    },
-    {
-     "area": "Economía",
-     "wallets": 91,
-     "walletsPct": 60.7,
-     "usd": 1055216.33
+     "wallets": 101,
+     "walletsPct": 67.3,
+     "usd": 151308.54
     },
     {
      "area": "Cripto",
-     "wallets": 89,
-     "walletsPct": 59.3,
-     "usd": 459146.99
+     "wallets": 96,
+     "walletsPct": 64,
+     "usd": 250724.48
     },
     {
      "area": "Otras elecciones",
-     "wallets": 87,
-     "walletsPct": 58,
-     "usd": 331859.72
+     "wallets": 92,
+     "walletsPct": 61.3,
+     "usd": 256845.4
     },
     {
-     "area": "Cultura y tecnología",
-     "wallets": 74,
-     "walletsPct": 49.3,
-     "usd": 97003.04
+     "area": "Otras elecciones europeas",
+     "wallets": 91,
+     "walletsPct": 60.7,
+     "usd": 241508.85
+    },
+    {
+     "area": "Economía",
+     "wallets": 75,
+     "walletsPct": 50,
+     "usd": 314923.87
     },
     {
      "area": "Brasil",
-     "wallets": 66,
-     "walletsPct": 44,
-     "usd": 160030.67
+     "wallets": 74,
+     "walletsPct": 49.3,
+     "usd": 247688.18
+    },
+    {
+     "area": "Cultura y tecnología",
+     "wallets": 67,
+     "walletsPct": 44.7,
+     "usd": 191824.26
     }
    ],
    "events": [
     {
      "title": "Will Carlos Cuerpo be the next Prime Minister of Spain?",
      "area": "España",
-     "wallets": 51,
-     "usd": 97420.27
+     "wallets": 41,
+     "usd": 38770.95
     },
     {
      "title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
      "area": "Guerra y geopolítica",
-     "wallets": 45,
-     "usd": 17308.55
+     "wallets": 40,
+     "usd": 92264
     },
     {
      "title": "Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election?",
      "area": "Brasil",
-     "wallets": 44,
-     "usd": 99190.04
+     "wallets": 39,
+     "usd": 156896.15
     },
     {
-     "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
-     "area": "Política de EE. UU.",
-     "wallets": 44,
-     "usd": 49876.51
-    },
-    {
-     "title": "Will Jordan Bardella win the 2027 French presidential election?",
-     "area": "Otras elecciones europeas",
-     "wallets": 41,
-     "usd": 75364.38
-    },
-    {
-     "title": "Will Portugal win the 2026 FIFA World Cup?",
-     "area": "Otras elecciones europeas",
+     "title": "Will Spain win the 2026 FIFA World Cup?",
+     "area": "España",
      "wallets": 36,
-     "usd": 31827.53
-    },
-    {
-     "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-     "area": "Economía",
-     "wallets": 35,
-     "usd": 546911.9
+     "usd": 406178.11
     },
     {
      "title": "Will the Republicans win the Texas Senate race in 2026?",
      "area": "Política de EE. UU.",
-     "wallets": 35,
-     "usd": 23586.71
+     "wallets": 33,
+     "usd": 74324.76
     },
     {
-     "title": "Jensen Huang announced resignation or removal by December 31, 2026?",
-     "area": "Otros",
+     "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
+     "area": "Política de EE. UU.",
+     "wallets": 31,
+     "usd": 69999.54
+    },
+    {
+     "title": "Will the Democrats win the Michigan Senate race in 2026?",
+     "area": "Política de EE. UU.",
+     "wallets": 30,
+     "usd": 57791.97
+    },
+    {
+     "title": "Will David Lisnard win the 2027 French presidential election?",
+     "area": "Otras elecciones europeas",
+     "wallets": 30,
+     "usd": 22732.92
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+     "area": "Economía",
      "wallets": 29,
-     "usd": 20830.59
+     "usd": 75221.93
     },
     {
-     "title": "US announces end of Iranian blockade by October 15, 2026?",
-     "area": "Guerra y geopolítica",
-     "wallets": 27,
-     "usd": 134201.68
+     "title": "Will Dan Sullivan win the Alaska Senate race in 2026?",
+     "area": "Política de EE. UU.",
+     "wallets": 29,
+     "usd": 60656.41
     },
     {
      "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
      "area": "Otras elecciones",
-     "wallets": 27,
-     "usd": 17767.37
-    },
-    {
-     "title": "Will Harry Kane win the 2026 Ballon d'Or?",
-     "area": "Otros",
-     "wallets": 26,
-     "usd": 23597.96
-    },
-    {
-     "title": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-     "area": "Política de EE. UU.",
-     "wallets": 25,
-     "usd": 36302.9
-    },
-    {
-     "title": "2026 Balance of Power: R Senate, R House",
-     "area": "Política de EE. UU.",
-     "wallets": 25,
-     "usd": 24366.88
-    },
-    {
-     "title": "Will Marco Rubio win the 2028 US Presidential Election?",
-     "area": "Otras elecciones",
-     "wallets": 25,
-     "usd": 18682.45
+     "wallets": 28,
+     "usd": 27319.17
     },
     {
      "title": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
      "area": "Política de EE. UU.",
-     "wallets": 25,
-     "usd": 16687.9
+     "wallets": 27,
+     "usd": 50241.51
     },
     {
-     "title": "Will the Republicans win the Kansas Senate race in 2026?",
-     "area": "Política de EE. UU.",
-     "wallets": 24,
-     "usd": 30842.8
-    },
-    {
-     "title": "Israel x Iran ceasefire continues through November 15?",
+     "title": "US announces end of Iranian blockade by November 30, 2026?",
      "area": "Guerra y geopolítica",
-     "wallets": 24,
-     "usd": 26250.45
+     "wallets": 25,
+     "usd": 44653.82
     },
     {
-     "title": "Will Lee Shu-chuan win the next New Taipei Mayor election?",
-     "area": "Política de EE. UU.",
-     "wallets": 24,
-     "usd": 12289.54
-    },
-    {
-     "title": "Will there be no change in Fed interest rates after the October 2026 meeting?",
-     "area": "Economía",
+     "title": "Israel x Iran ceasefire continues through November 30?",
+     "area": "Guerra y geopolítica",
      "wallets": 23,
-     "usd": 88442.61
+     "usd": 48096.04
     },
     {
-     "title": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+     "title": "Will JD Vance win the 2028 US Presidential Election?",
      "area": "Política de EE. UU.",
      "wallets": 23,
-     "usd": 18319.6
+     "usd": 9234.3
     },
     {
-     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
-     "area": "Política de EE. UU.",
-     "wallets": 23,
-     "usd": 14691.6
-    },
-    {
-     "title": "Will Curtis Priem be the next CEO of NVIDIA?",
-     "area": "Otros",
-     "wallets": 23,
-     "usd": 12664.65
-    },
-    {
-     "title": "Will the Democrats win the Maine Senate race in 2026?",
-     "area": "Política de EE. UU.",
-     "wallets": 23,
-     "usd": 7254.97
-    },
-    {
-     "title": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
+     "title": "Will Anthropic's market cap be between $1.25T and $1.5T at market close on IPO day?",
      "area": "Guerra y geopolítica",
      "wallets": 22,
-     "usd": 6030.21
+     "usd": 61422.37
+    },
+    {
+     "title": "Will the U.S. invade Iran before 2027?",
+     "area": "Guerra y geopolítica",
+     "wallets": 22,
+     "usd": 15949.08
+    },
+    {
+     "title": "2026 Balance of Power: Other",
+     "area": "Otros",
+     "wallets": 21,
+     "usd": 51353.06
+    },
+    {
+     "title": "US x Iran ceasefire continues through November 8?",
+     "area": "Guerra y geopolítica",
+     "wallets": 20,
+     "usd": 29099.72
+    },
+    {
+     "title": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+     "area": "Política de EE. UU.",
+     "wallets": 20,
+     "usd": 15726.38
+    },
+    {
+     "title": "Lionel Messi: 1+ goals + assists AND Mikel Oyarzabal: 1+ goals + assists AND Will Spain vs. Argentina end in a draw?",
+     "area": "España",
+     "wallets": 20,
+     "usd": 8434.43
+    },
+    {
+     "title": "Will the Republicans win the Maine Senate race in 2026?",
+     "area": "Política de EE. UU.",
+     "wallets": 20,
+     "usd": 5277.96
+    },
+    {
+     "title": "US x Iran permanent peace deal by May 31, 2026?",
+     "area": "Guerra y geopolítica",
+     "wallets": 19,
+     "usd": 40313.61
+    },
+    {
+     "title": "Will Harry Kane win the 2026 Ballon d'Or?",
+     "area": "Otros",
+     "wallets": 19,
+     "usd": 22786.12
+    },
+    {
+     "title": "Will there be no new be CEO of NVIDIA by December 31, 2028?",
+     "area": "Otros",
+     "wallets": 19,
+     "usd": 22332.3
     }
    ]
   }
  },
  "funding": {
-  "walletsChecked": 43,
-  "walletsNoOutsideInflow": 9,
-  "betUsdNoOutsideInflow": 64393.35,
-  "inflowUsd": 1658298.62,
+  "walletsChecked": 68,
+  "walletsNoOutsideInflow": 14,
+  "betUsdNoOutsideInflow": 127543.88,
+  "inflowUsd": 2014485.47,
   "tokens": {
-   "USDC.e": 1293205.67,
-   "pUSD": 158542.24,
-   "USDC": 206550.71
+   "USDC.e": 1548260.37,
+   "pUSD": 198087.58,
+   "USDC": 268137.52
   },
   "byCategory": [
    {
     "key": "contrato do Polymarket",
     "label": "Contratos del propio Polymarket (premios, canjes, depósitos)",
-    "inflowUsd": 450374.58,
-    "pct": 27.2,
-    "wallets": 31
+    "inflowUsd": 592867.35,
+    "pct": 29.4,
+    "wallets": 53
    },
    {
     "key": "conta de usuário do Polymarket",
     "label": "Otra cuenta de Polymarket (transferencia entre cuentas)",
-    "inflowUsd": 72653.36,
-    "pct": 4.4,
-    "wallets": 12
+    "inflowUsd": 98204.38,
+    "pct": 4.9,
+    "wallets": 18
    },
    {
     "key": "troca descentralizada",
     "label": "Intercambio descentralizado (otra cripto convertida en dólar digital)",
-    "inflowUsd": 220025.13,
-    "pct": 13.3,
-    "wallets": 7
+    "inflowUsd": 281674.51,
+    "pct": 14,
+    "wallets": 13
    },
    {
     "key": "ponte entre redes",
     "label": "Puente entre blockchains",
-    "inflowUsd": 484555.18,
-    "pct": 29.2,
-    "wallets": 14
+    "inflowUsd": 533737.29,
+    "pct": 26.5,
+    "wallets": 20
    },
    {
     "key": "corretora",
     "label": "Exchange con etiqueta pública",
-    "inflowUsd": 31818.3,
-    "pct": 1.9,
-    "wallets": 3
+    "inflowUsd": 89356.21,
+    "pct": 4.4,
+    "wallets": 7
+   },
+   {
+    "key": "MoonPay",
+    "label": "MoonPay (compra con tarjeta)",
+    "inflowUsd": 3966.9,
+    "pct": 0.2,
+    "wallets": 2
    },
    {
     "key": "carteira sem rótulo",
     "label": "Billetera personal sin etiqueta",
-    "inflowUsd": 337568.51,
-    "pct": 20.4,
-    "wallets": 13
+    "inflowUsd": 339915.13,
+    "pct": 16.9,
+    "wallets": 18
    },
    {
     "key": "outro contrato",
     "label": "Otro contrato",
-    "inflowUsd": 61303.56,
+    "inflowUsd": 74763.7,
     "pct": 3.7,
-    "wallets": 23
+    "wallets": 38
    }
   ],
-  "funderAddresses": 125,
-  "personalFunderGroups": 1,
+  "funderAddresses": 160,
+  "personalFunderGroups": 2,
   "personalFunderGroupSizes": [
-   5
+   8,
+   4
   ],
   "walletsThatFundedOtherStudiedWallets": "<3"
  }
