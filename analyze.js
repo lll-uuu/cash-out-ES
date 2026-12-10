@@ -126,6 +126,11 @@ function groupWallets(trades, anomalies) {
 
 // ---------- 3. Public history of each studied wallet (kept only as aggregates) ----------
 
+async function oldest(wallet) {
+  const one = await get(`${API}/v2/activity?user=${wallet}&limit=1&sort_direction=ASC`);
+  return one && one.data && one.data[0] ? Number(one.data[0].timestamp) : null;
+}
+
 async function history(wallet) {
   const hours = new Array(24).fill(0);   // trades per UTC hour of day, across all markets
   const events = {};                     // eventSlug -> { usd, n, title }
@@ -159,11 +164,11 @@ async function history(wallet) {
     await sleep(150);
   }
   for (const k in events) { events[k].usd = r2(events[k].usd); if (events[k].br) { events[k].br.lula = r2(events[k].br.lula); events[k].br.flavio = r2(events[k].br.flavio); } }
-  if (n >= A.maxActivity) { // history was cut short; ask for the very first item separately
-    const one = await get(`${API}/v2/activity?user=${wallet}&limit=1&sort_direction=ASC`);
-    if (one && one.data && one.data[0]) first = Math.min(first, Number(one.data[0].timestamp));
-  }
-  return { at: Math.floor(Date.now() / 1000), first: first === Infinity ? null : first, n, hours, events, capped: n >= A.maxActivity };
+  // The pages above are newest first and stop at maxActivity items, so for busy wallets they never
+  // reach the first activity. Always ask for the oldest item directly (sort_direction=ASC works on v2).
+  const firstAsc = await oldest(wallet);
+  if (firstAsc != null) first = Math.min(first, firstAsc);
+  return { at: Math.floor(Date.now() / 1000), first: first === Infinity ? null : first, firstAsc: firstAsc != null, n, hours, events, capped: n >= A.maxActivity };
 }
 
 // The quietest six hours of a wallet's day are probably night. Centring them on 03:30 local
@@ -412,8 +417,9 @@ function walletAge(wallets, cache, per, trades) {
   const usd = { ...Object.fromEntries(Object.keys(buckets).map(k => [k, 0])) };
   let n = 0;
   for (const w of wallets) {
-    const h = cache[w]; if (!h || h.first == null || !firstBet.has(w)) continue;
+    const h = cache[w]; if (!h || h.first == null || !h.firstAsc || !firstBet.has(w)) continue;
     const d = (firstBet.get(w) - h.first) / 86400;
+    if (d < 0) continue; // first activity unknown
     const k = d < 1 ? "menos de 1 día" : d < 7 ? "1 a 7 días" : d < 28 ? "1 a 4 semanas" : d < 182 ? "1 a 6 meses" : "más de 6 meses";
     buckets[k]++; usd[k] += per.get(w).usd; n++;
   }
@@ -611,6 +617,10 @@ async function main() {
   let fetched = 0;
   for (const w of study) {
     const h = cache.history[w];
+    if (!OFFLINE && h && !h.firstAsc) { // fix ages cached before the oldest-item lookup existed
+      try { const f = await oldest(w); if (f != null) { h.first = Math.min(h.first == null ? Infinity : h.first, f); h.firstAsc = true; } } catch (e) {}
+      await sleep(120);
+    }
     if (OFFLINE || (h && now - h.at < A.refreshDays * 86400)) continue;
     try { cache.history[w] = await history(w); fetched++; } catch (e) { console.log("history failed:", e.message); }
     await sleep(120);
