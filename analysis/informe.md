@@ -1,6 +1,6 @@
 # Cash Out · España: análisis agregado
 
-Elecciones generales del 29 de noviembre de 2026, mercado «spain-general-election-winner» de Polymarket (qué partido gana más escaños). Actualizado el 2026-12-10 12:43 (hora de Madrid). 333 horas registradas, del 2026-10-05T19Z al 2026-11-29T19Z (UTC).
+Elecciones generales del 29 de noviembre de 2026, mercado «spain-general-election-winner» de Polymarket (qué partido gana más escaños). Actualizado el 2026-12-10 12:47 (hora de Madrid). 333 horas registradas, del 2026-10-05T19Z al 2026-11-29T19Z (UTC).
 
 Ninguna dirección de billetera aparece aquí. Cada número es una suma o un conteo sobre un grupo, y los grupos de menos de 3 billeteras se omiten.
 
@@ -159,11 +159,11 @@ Para cada billetera con historial suficiente, las seis horas más tranquilas del
 
 | Edad | Grandes | % | Apostado |
 |---|---:|---:|---:|
-| menos de 1 día | 23 | 33,8% | US$ 226.786 |
-| 1 a 7 días | 5 | 7,4% | US$ 53.729 |
-| 1 a 4 semanas | 7 | 10,3% | US$ 117.108 |
-| 1 a 6 meses | 18 | 26,5% | US$ 246.943 |
-| más de 6 meses | 15 | 22,1% | US$ 213.305 |
+| menos de 1 día | 9 | 13,2% | US$ 53.475 |
+| 1 a 7 días | 4 | 5,9% | US$ 46.370 |
+| 1 a 4 semanas | 3 | 4,4% | US$ 42.708 |
+| 1 a 6 meses | 15 | 22,1% | US$ 152.272 |
+| más de 6 meses | 37 | 54,4% | US$ 563.047 |
 
 ## En qué más apuestan
 
