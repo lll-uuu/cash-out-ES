@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 13 dic, 01:01 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 13 dic, 14:12 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.639.649 apostados por 5353 billeteras en 34704 apuestas, desde el 26 jun, 23:15.
+US$ 4.640.500 apostados por 5353 billeteras en 34713 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 97,3% | US$ 1.189.196 | US$ 728.406 |
-| Pedro Sánchez | 0,4% | US$ 722.047 | US$ 922.968 |
+| Alberto Núñez Feijóo | 97,5% | US$ 1.190.014 | US$ 728.406 |
+| Pedro Sánchez | 0,4% | US$ 722.047 | US$ 923.000 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.323 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 12.613 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.032 | US$ 123.182 |
@@ -42,18 +42,18 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 662.557 apostados por 2468 billeteras en 10507 apuestas, desde el 3 dic, 03:05.
+US$ 663.027 apostados por 2470 billeteras en 10518 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 2,5% | US$ 162.658 | US$ 184.959 |
+| December 31, 2026 | 2,9% | US$ 162.658 | US$ 185.062 |
 | January 15, 2027 | 36,5% | US$ 22.069 | US$ 23.358 |
-| January 31, 2027 | 91,5% | US$ 43.674 | US$ 19.508 |
+| January 31, 2027 | 91,5% | US$ 43.674 | US$ 19.556 |
 | February 15, 2027 | 96,5% | US$ 3.339 | US$ 908 |
 | February 28, 2027 | 97,7% | US$ 4.000 | US$ 956 |
-| January 7, 2027 | 3,7% | US$ 1.010 | US$ 2.364 |
-| January 22, 2027 | 73,5% | US$ 9.541 | US$ 5.324 |
+| January 7, 2027 | 3,7% | US$ 1.011 | US$ 2.364 |
+| January 22, 2027 | 77,5% | US$ 9.781 | US$ 5.402 |
 
 Las 5 billeteras más grandes ponen el 18,4% del dinero.
 Ballenas (US$ 5.000+ en una hora): 3 billeteras, 4 veces.
@@ -80,7 +80,7 @@ US$ 25.921 apostados por 161 billeteras en 888 apuestas, desde el 18 nov, 04:48.
 | PP winner, Feijóo PM | 96,8% | US$ 4.984 | US$ 1.758 |
 | PSOE winner, Sánchez PM | 0% | US$ 1.717 | US$ 7.216 |
 | PSOE winner, Feijóo PM | 0% | US$ 1.504 | US$ 3.908 |
-| PP winner, Sánchez PM | 0,5% | US$ 848 | US$ 3.986 |
+| PP winner, Sánchez PM | 0,4% | US$ 848 | US$ 3.986 |
 
 Las 5 billeteras más grandes ponen el 44,6% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
@@ -203,16 +203,16 @@ Ninguna ballena (US$ 5.000+ en una hora).
 
 ## Who will receive the first mandate to form Spain's next government?
 
-US$ 55.924 apostados por 187 billeteras en 1595 apuestas, desde el 18 nov, 03:58.
+US$ 55.925 apostados por 187 billeteras en 1597 apuestas, desde el 18 nov, 03:58.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 98,5% | US$ 8.314 | US$ 1.797 |
+| Alberto Núñez Feijóo | 98,9% | US$ 8.314 | US$ 1.798 |
 | Óscar Puente | 0,1% | US$ 939 | US$ 2.239 |
 | Yolanda Díaz | 0,1% | US$ 935 | US$ 2.182 |
 | Miguel Tellado | 0,1% | US$ 389 | US$ 2.602 |
 | Salvador Illa | 0,1% | US$ 805 | US$ 2.166 |
-| Pedro Sánchez | 0,9% | US$ 677 | US$ 2.223 |
+| Pedro Sánchez | 0,4% | US$ 677 | US$ 2.223 |
 | Ernest Urtasun | 0,1% | US$ 549 | US$ 2.263 |
 | Ester Muñoz | 0,1% | US$ 47 | US$ 2.746 |
 | María Jesús Montero | 0,1% | US$ 55 | US$ 2.544 |
