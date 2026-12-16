@@ -1,18 +1,18 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 16 dic, 17:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 16 dic, 19:54 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.682.353 apostados por 5364 billeteras en 34842 apuestas, desde el 26 jun, 23:15.
+US$ 4.682.652 apostados por 5369 billeteras en 34864 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 97,6% | US$ 1.192.404 | US$ 765.605 |
-| Pedro Sánchez | 0,4% | US$ 722.827 | US$ 923.100 |
-| Santiago Abascal (ultra) | 0,1% | US$ 44.862 | US$ 479.766 |
+| Alberto Núñez Feijóo | 97,3% | US$ 1.192.474 | US$ 765.806 |
+| Pedro Sánchez | 0,4% | US$ 722.843 | US$ 923.109 |
+| Santiago Abascal (ultra) | 0,1% | US$ 44.863 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 12.907 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.401 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.222 | US$ 35.298 |
@@ -42,20 +42,20 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 671.277 apostados por 2486 billeteras en 10642 apuestas, desde el 3 dic, 03:05.
+US$ 672.610 apostados por 2489 billeteras en 10673 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 4,7% | US$ 163.328 | US$ 186.720 |
-| January 15, 2027 | 42,5% | US$ 23.377 | US$ 23.524 |
-| January 31, 2027 | 91% | US$ 43.694 | US$ 19.929 |
+| December 31, 2026 | 1,6% | US$ 163.334 | US$ 186.998 |
+| January 15, 2027 | 42% | US$ 24.225 | US$ 23.645 |
+| January 31, 2027 | 91% | US$ 43.694 | US$ 19.941 |
 | February 15, 2027 | 98,3% | US$ 5.349 | US$ 958 |
-| February 28, 2027 | 98,6% | US$ 4.408 | US$ 956 |
-| January 7, 2027 | 4% | US$ 1.271 | US$ 3.454 |
-| January 22, 2027 | 74% | US$ 9.801 | US$ 5.618 |
+| February 28, 2027 | 97,4% | US$ 4.408 | US$ 956 |
+| January 7, 2027 | 3,7% | US$ 1.274 | US$ 3.454 |
+| January 22, 2027 | 77% | US$ 9.867 | US$ 5.618 |
 
-Las 5 billeteras más grandes ponen el 18,9% del dinero.
+Las 5 billeteras más grandes ponen el 18,8% del dinero.
 Ballenas (US$ 5.000+ en una hora): 3 billeteras, 4 veces.
 
 Apuestas individuales de US$ 1.000 o más:
@@ -80,7 +80,7 @@ US$ 25.923 apostados por 162 billeteras en 889 apuestas, desde el 18 nov, 04:48.
 | PP winner, Feijóo PM | 96,9% | US$ 4.986 | US$ 1.758 |
 | PSOE winner, Sánchez PM | 0% | US$ 1.717 | US$ 7.216 |
 | PSOE winner, Feijóo PM | 0% | US$ 1.504 | US$ 3.908 |
-| PP winner, Sánchez PM | 0,5% | US$ 848 | US$ 3.986 |
+| PP winner, Sánchez PM | 0,4% | US$ 848 | US$ 3.986 |
 
 Las 5 billeteras más grandes ponen el 44,6% del dinero.
 Ninguna ballena (US$ 5.000+ en una hora).
@@ -93,13 +93,13 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Spain General Election: PP + Vox get 50%+ of Vote?
 
-US$ 83.607 apostados por 341 billeteras en 1098 apuestas, desde el 14 oct, 15:50.
+US$ 84.077 apostados por 345 billeteras en 1103 apuestas, desde el 14 oct, 15:50.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Sí (ultra) | 0,5% | US$ 34.028 | US$ 49.579 |
+| Sí (ultra) | 0% | US$ 34.097 | US$ 49.981 |
 
-Las 5 billeteras más grandes ponen el 35,7% del dinero.
+Las 5 billeteras más grandes ponen el 35,5% del dinero.
 Ballenas (US$ 5.000+ en una hora): <3 billeteras, 1 veces.
 
 Apuestas individuales de US$ 1.000 o más:
@@ -169,7 +169,7 @@ US$ 62.222 apostados por 431 billeteras en 1919 apuestas, desde el 22 oct, 02:27
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | <16% | 1,2% | US$ 3.440 | US$ 5.919 |
-| 16-18% | 98,2% | US$ 12.527 | US$ 5.364 |
+| 16-18% | 98,3% | US$ 12.527 | US$ 5.364 |
 | 18-20% | 0% | US$ 2.181 | US$ 3.192 |
 | 20-22% (ultra) | 0% | US$ 2.358 | US$ 6.254 |
 | 22%+ (ultra) | 0% | US$ 3.618 | US$ 17.368 |
@@ -207,7 +207,7 @@ US$ 55.938 apostados por 189 billeteras en 1605 apuestas, desde el 18 nov, 03:58
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 99,3% | US$ 8.327 | US$ 1.798 |
+| Alberto Núñez Feijóo | 99,4% | US$ 8.327 | US$ 1.798 |
 | Óscar Puente | 0,1% | US$ 939 | US$ 2.239 |
 | Yolanda Díaz | 0,1% | US$ 935 | US$ 2.182 |
 | Miguel Tellado | 0,1% | US$ 389 | US$ 2.602 |
@@ -233,8 +233,8 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Quién apuesta a una extrema derecha fuerte
 
-En todos estos mercados, 1063 billeteras pusieron US$ 188.859 en apuestas ultra.
-313 de ellas también apuestan en el mercado principal (quién gana más escaños).
+En todos estos mercados, 1065 billeteras pusieron US$ 188.929 en apuestas ultra.
+314 de ellas también apuestan en el mercado principal (quién gana más escaños).
 De las 183 que tienen su historial leído, 65 también apostaron en la elección presidencial de Brasil: US$ 738.312 a Flávio Bolsonaro y US$ 637.708 a Lula (53,7% a Flávio).
 
 Dinero en apuestas ultra por día (los días del 24 al 29 de noviembre, en negrita, son los de la veda de encuestas):
@@ -337,3 +337,4 @@ Dinero en apuestas ultra por día (los días del 24 al 29 de noviembre, en negri
 | 2026-12-13 | US$ 528 |
 | 2026-12-14 | US$ 38 |
 | 2026-12-15 | US$ 2.406 |
+| 2026-12-16 | US$ 70 |
