@@ -1,18 +1,18 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 18 dic, 00:33 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 18 dic, 06:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.709.088 apostados por 5374 billeteras en 34943 apuestas, desde el 26 jun, 23:15.
+US$ 4.726.466 apostados por 5375 billeteras en 34953 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 96% | US$ 1.207.168 | US$ 772.865 |
+| Alberto Núñez Feijóo | 97,3% | US$ 1.224.518 | US$ 772.890 |
 | Pedro Sánchez | 0,4% | US$ 727.508 | US$ 923.114 |
-| Santiago Abascal (ultra) | 0,1% | US$ 44.863 | US$ 479.766 |
+| Santiago Abascal (ultra) | 0,1% | US$ 44.865 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 12.907 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.414 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.222 | US$ 35.298 |
@@ -25,7 +25,7 @@ US$ 4.709.088 apostados por 5374 billeteras en 34943 apuestas, desde el 26 jun, 
 | …y otros 9 resultados | | | |
 
 Las 5 billeteras más grandes ponen el 16,8% del dinero.
-Ballenas (US$ 5.000+ en una hora): 56 billeteras, 126 veces.
+Ballenas (US$ 5.000+ en una hora): 56 billeteras, 127 veces.
 
 Apuestas individuales de US$ 1.000 o más:
 
@@ -42,18 +42,18 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 673.500 apostados por 2491 billeteras en 10695 apuestas, desde el 3 dic, 03:05.
+US$ 673.755 apostados por 2493 billeteras en 10708 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 2% | US$ 163.490 | US$ 187.005 |
-| January 15, 2027 | 42% | US$ 24.225 | US$ 23.645 |
+| December 31, 2026 | 1,9% | US$ 163.490 | US$ 187.005 |
+| January 15, 2027 | 35% | US$ 24.246 | US$ 23.878 |
 | January 31, 2027 | 90,5% | US$ 43.694 | US$ 19.968 |
 | February 15, 2027 | 98,1% | US$ 5.349 | US$ 958 |
 | February 28, 2027 | 98,5% | US$ 4.408 | US$ 956 |
 | January 7, 2027 | 2,7% | US$ 1.305 | US$ 4.119 |
-| January 22, 2027 | 76,5% | US$ 9.869 | US$ 5.618 |
+| January 22, 2027 | 75,5% | US$ 9.869 | US$ 5.618 |
 
 Las 5 billeteras más grandes ponen el 18,9% del dinero.
 Ballenas (US$ 5.000+ en una hora): 3 billeteras, 4 veces.
@@ -233,7 +233,7 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Quién apuesta a una extrema derecha fuerte
 
-En todos estos mercados, 1065 billeteras pusieron US$ 188.929 en apuestas ultra.
+En todos estos mercados, 1066 billeteras pusieron US$ 188.932 en apuestas ultra.
 314 de ellas también apuestan en el mercado principal (quién gana más escaños).
 De las 183 que tienen su historial leído, 65 también apostaron en la elección presidencial de Brasil: US$ 738.312 a Flávio Bolsonaro y US$ 637.708 a Lula (53,7% a Flávio).
 
@@ -338,3 +338,4 @@ Dinero en apuestas ultra por día (los días del 24 al 29 de noviembre, en negri
 | 2026-12-14 | US$ 38 |
 | 2026-12-15 | US$ 2.406 |
 | 2026-12-16 | US$ 70 |
+| 2026-12-18 | US$ 2 |
