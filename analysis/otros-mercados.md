@@ -1,20 +1,20 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 18 dic, 06:04 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 18 dic, 12:10 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.726.466 apostados por 5375 billeteras en 34953 apuestas, desde el 26 jun, 23:15.
+US$ 4.727.064 apostados por 5377 billeteras en 34958 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 97,3% | US$ 1.224.518 | US$ 772.890 |
-| Pedro Sánchez | 0,4% | US$ 727.508 | US$ 923.114 |
+| Alberto Núñez Feijóo | 97,3% | US$ 1.225.105 | US$ 772.890 |
+| Pedro Sánchez | 0,3% | US$ 727.508 | US$ 923.119 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.865 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 12.907 | US$ 262.566 |
-| Isabel Díaz Ayuso | 0,1% | US$ 15.414 | US$ 123.182 |
+| Isabel Díaz Ayuso | 0,1% | US$ 15.421 | US$ 123.182 |
 | Yolanda Díaz | 0,1% | US$ 12.222 | US$ 35.298 |
 | María Jesús Montero | 0,1% | US$ 191 | US$ 9.998 |
 | Pepa Millán | 0,1% | US$ 17 | US$ 9.946 |
@@ -47,12 +47,12 @@ US$ 673.755 apostados por 2493 billeteras en 10708 apuestas, desde el 3 dic, 03:
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 1,9% | US$ 163.490 | US$ 187.005 |
+| December 31, 2026 | 1,8% | US$ 163.490 | US$ 187.005 |
 | January 15, 2027 | 35% | US$ 24.246 | US$ 23.878 |
 | January 31, 2027 | 90,5% | US$ 43.694 | US$ 19.968 |
-| February 15, 2027 | 98,1% | US$ 5.349 | US$ 958 |
-| February 28, 2027 | 98,5% | US$ 4.408 | US$ 956 |
-| January 7, 2027 | 2,7% | US$ 1.305 | US$ 4.119 |
+| February 15, 2027 | 98,2% | US$ 5.349 | US$ 958 |
+| February 28, 2027 | 98,7% | US$ 4.408 | US$ 956 |
+| January 7, 2027 | 2,1% | US$ 1.305 | US$ 4.119 |
 | January 22, 2027 | 75,5% | US$ 9.869 | US$ 5.618 |
 
 Las 5 billeteras más grandes ponen el 18,9% del dinero.
@@ -77,7 +77,7 @@ US$ 25.928 apostados por 162 billeteras en 890 apuestas, desde el 18 nov, 04:48.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| PP winner, Feijóo PM | 96,4% | US$ 4.986 | US$ 1.758 |
+| PP winner, Feijóo PM | 96,7% | US$ 4.986 | US$ 1.758 |
 | PSOE winner, Sánchez PM | 0% | US$ 1.717 | US$ 7.216 |
 | PSOE winner, Feijóo PM | 0% | US$ 1.504 | US$ 3.908 |
 | PP winner, Sánchez PM | 0,5% | US$ 848 | US$ 3.991 |
@@ -168,8 +168,8 @@ US$ 62.952 apostados por 433 billeteras en 1932 apuestas, desde el 22 oct, 02:27
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| <16% | 1,2% | US$ 3.448 | US$ 5.920 |
-| 16-18% | 96% | US$ 12.903 | US$ 5.709 |
+| <16% | 1% | US$ 3.448 | US$ 5.920 |
+| 16-18% | 96,1% | US$ 12.903 | US$ 5.709 |
 | 18-20% | 0% | US$ 2.181 | US$ 3.192 |
 | 20-22% (ultra) | 0% | US$ 2.358 | US$ 6.254 |
 | 22%+ (ultra) | 0% | US$ 3.618 | US$ 17.368 |
@@ -207,7 +207,7 @@ US$ 55.938 apostados por 189 billeteras en 1605 apuestas, desde el 18 nov, 03:58
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 99,4% | US$ 8.327 | US$ 1.798 |
+| Alberto Núñez Feijóo | 99,5% | US$ 8.327 | US$ 1.798 |
 | Óscar Puente | 0,1% | US$ 939 | US$ 2.239 |
 | Yolanda Díaz | 0,1% | US$ 935 | US$ 2.182 |
 | Miguel Tellado | 0,1% | US$ 389 | US$ 2.602 |
