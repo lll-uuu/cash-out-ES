@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 19 dic, 02:13 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 19 dic, 08:46 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.727.266 apostados por 5377 billeteras en 34974 apuestas, desde el 26 jun, 23:15.
+US$ 4.727.717 apostados por 5377 billeteras en 34979 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 96,9% | US$ 1.225.107 | US$ 773.089 |
-| Pedro Sánchez | 0,3% | US$ 727.508 | US$ 923.120 |
+| Alberto Núñez Feijóo | 96,8% | US$ 1.225.107 | US$ 773.358 |
+| Pedro Sánchez | 0,3% | US$ 727.690 | US$ 923.120 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.867 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 12.907 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.421 | US$ 123.182 |
@@ -24,7 +24,7 @@ US$ 4.727.266 apostados por 5377 billeteras en 34974 apuestas, desde el 26 jun, 
 | Borja Sémper | 0,1% | US$ 29 | US$ 9.490 |
 | …y otros 9 resultados | | | |
 
-Las 5 billeteras más grandes ponen el 16,8% del dinero.
+Las 5 billeteras más grandes ponen el 16,7% del dinero.
 Ballenas (US$ 5.000+ en una hora): 56 billeteras, 127 veces.
 
 Apuestas individuales de US$ 1.000 o más:
@@ -42,18 +42,18 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 673.831 apostados por 2495 billeteras en 10717 apuestas, desde el 3 dic, 03:05.
+US$ 673.849 apostados por 2497 billeteras en 10724 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
 | December 31, 2026 | 1,8% | US$ 163.490 | US$ 187.005 |
 | January 15, 2027 | 34,5% | US$ 24.303 | US$ 23.895 |
-| January 31, 2027 | 90,5% | US$ 43.694 | US$ 19.969 |
+| January 31, 2027 | 90,5% | US$ 43.700 | US$ 19.969 |
 | February 15, 2027 | 98,3% | US$ 5.349 | US$ 958 |
-| February 28, 2027 | 99,3% | US$ 4.408 | US$ 956 |
-| January 7, 2027 | 2,1% | US$ 1.305 | US$ 4.119 |
-| January 22, 2027 | 76% | US$ 9.869 | US$ 5.620 |
+| February 28, 2027 | 99,5% | US$ 4.408 | US$ 956 |
+| January 7, 2027 | 3,4% | US$ 1.315 | US$ 4.119 |
+| January 22, 2027 | 76% | US$ 9.870 | US$ 5.621 |
 
 Las 5 billeteras más grandes ponen el 18,9% del dinero.
 Ballenas (US$ 5.000+ en una hora): 3 billeteras, 4 veces.
@@ -77,7 +77,7 @@ US$ 25.928 apostados por 162 billeteras en 890 apuestas, desde el 18 nov, 04:48.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| PP winner, Feijóo PM | 96,4% | US$ 4.986 | US$ 1.758 |
+| PP winner, Feijóo PM | 96,9% | US$ 4.986 | US$ 1.758 |
 | PSOE winner, Sánchez PM | 0% | US$ 1.717 | US$ 7.216 |
 | PSOE winner, Feijóo PM | 0% | US$ 1.504 | US$ 3.908 |
 | PP winner, Sánchez PM | 0,5% | US$ 848 | US$ 3.991 |
@@ -168,7 +168,7 @@ US$ 62.952 apostados por 433 billeteras en 1932 apuestas, desde el 22 oct, 02:27
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| <16% | 0,2% | US$ 3.448 | US$ 5.920 |
+| <16% | 0,1% | US$ 3.448 | US$ 5.920 |
 | 16-18% | 95,6% | US$ 12.903 | US$ 5.709 |
 | 18-20% | 0% | US$ 2.181 | US$ 3.192 |
 | 20-22% (ultra) | 0% | US$ 2.358 | US$ 6.254 |
