@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 26 dic, 13:54 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 26 dic, 19:02 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.756.571 apostados por 5405 billeteras en 35169 apuestas, desde el 26 jun, 23:15.
+US$ 4.757.147 apostados por 5405 billeteras en 35175 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 98,4% | US$ 1.243.683 | US$ 781.896 |
-| Pedro Sánchez | 0,5% | US$ 729.248 | US$ 923.167 |
+| Alberto Núñez Feijóo | 98,3% | US$ 1.243.683 | US$ 781.915 |
+| Pedro Sánchez | 0,6% | US$ 729.805 | US$ 923.167 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.871 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 13.020 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.433 | US$ 123.182 |
@@ -42,20 +42,20 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 696.730 apostados por 2570 billeteras en 11188 apuestas, desde el 3 dic, 03:05.
+US$ 699.383 apostados por 2571 billeteras en 11217 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 0,7% | US$ 167.459 | US$ 191.260 |
-| January 15, 2027 | 70% | US$ 28.351 | US$ 27.071 |
+| December 31, 2026 | 1,1% | US$ 169.695 | US$ 191.313 |
+| January 15, 2027 | 75% | US$ 28.461 | US$ 27.073 |
 | January 31, 2027 | 96,5% | US$ 45.056 | US$ 21.496 |
 | February 15, 2027 | 98,9% | US$ 5.364 | US$ 958 |
 | February 28, 2027 | 98,7% | US$ 4.413 | US$ 957 |
-| January 7, 2027 | 2,5% | US$ 1.596 | US$ 5.297 |
-| January 22, 2027 | 93% | US$ 12.110 | US$ 6.452 |
+| January 7, 2027 | 3,8% | US$ 1.608 | US$ 5.539 |
+| January 22, 2027 | 93,3% | US$ 12.110 | US$ 6.452 |
 
-Las 5 billeteras más grandes ponen el 19,3% del dinero.
+Las 5 billeteras más grandes ponen el 19,6% del dinero.
 Ballenas (US$ 5.000+ en una hora): 3 billeteras, 4 veces.
 
 Apuestas individuales de US$ 1.000 o más:
