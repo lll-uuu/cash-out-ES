@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 28 dic, 01:58 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 28 dic, 09:00 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.761.079 apostados por 5409 billeteras en 35201 apuestas, desde el 26 jun, 23:15.
+US$ 4.762.482 apostados por 5410 billeteras en 35210 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 98,5% | US$ 1.246.756 | US$ 782.597 |
-| Pedro Sánchez | 0,4% | US$ 729.881 | US$ 923.249 |
+| Alberto Núñez Feijóo | 98,4% | US$ 1.246.756 | US$ 782.674 |
+| Pedro Sánchez | 0,4% | US$ 731.201 | US$ 923.256 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.881 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 13.029 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.433 | US$ 123.182 |
@@ -42,17 +42,17 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 714.605 apostados por 2585 billeteras en 11302 apuestas, desde el 3 dic, 03:05.
+US$ 714.993 apostados por 2587 billeteras en 11322 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 0,6% | US$ 169.697 | US$ 202.938 |
-| January 15, 2027 | 65% | US$ 30.178 | US$ 28.862 |
-| January 31, 2027 | 96,5% | US$ 45.056 | US$ 21.506 |
+| December 31, 2026 | 0,6% | US$ 169.697 | US$ 202.996 |
+| January 15, 2027 | 66% | US$ 30.447 | US$ 28.920 |
+| January 31, 2027 | 96,4% | US$ 45.056 | US$ 21.506 |
 | February 15, 2027 | 98,9% | US$ 5.364 | US$ 958 |
 | February 28, 2027 | 98,7% | US$ 4.413 | US$ 957 |
-| January 7, 2027 | 3% | US$ 1.608 | US$ 5.588 |
+| January 7, 2027 | 2,8% | US$ 1.611 | US$ 5.588 |
 | January 22, 2027 | 93,1% | US$ 12.110 | US$ 6.482 |
 
 Las 5 billeteras más grandes ponen el 19,2% del dinero.
@@ -208,7 +208,7 @@ US$ 56.605 apostados por 193 billeteras en 1616 apuestas, desde el 18 nov, 03:58
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 98,4% | US$ 8.362 | US$ 2.096 |
+| Alberto Núñez Feijóo | 98,9% | US$ 8.362 | US$ 2.096 |
 | Pedro Sánchez | 1,3% | US$ 687 | US$ 2.546 |
 | Óscar Puente | 0,1% | US$ 939 | US$ 2.239 |
 | Yolanda Díaz | 0,1% | US$ 935 | US$ 2.182 |
