@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 29 dic, 14:40 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 29 dic, 19:47 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.768.959 apostados por 5413 billeteras en 35236 apuestas, desde el 26 jun, 23:15.
+US$ 4.771.246 apostados por 5414 billeteras en 35253 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 98,5% | US$ 1.247.213 | US$ 788.650 |
-| Pedro Sánchez | 0,5% | US$ 731.239 | US$ 923.259 |
+| Alberto Núñez Feijóo | 98,6% | US$ 1.249.310 | US$ 788.839 |
+| Pedro Sánchez | 0,5% | US$ 731.242 | US$ 923.259 |
 | Santiago Abascal (ultra) | 0,1% | US$ 44.882 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 13.029 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.433 | US$ 123.182 |
@@ -42,20 +42,20 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 719.665 apostados por 2598 billeteras en 11379 apuestas, desde el 3 dic, 03:05.
+US$ 727.003 apostados por 2604 billeteras en 11489 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
-| December 31, 2026 | 0,3% | US$ 169.898 | US$ 205.969 |
-| January 15, 2027 | 76,5% | US$ 31.234 | US$ 29.297 |
-| January 31, 2027 | 96,1% | US$ 45.061 | US$ 21.523 |
+| December 31, 2026 | 0,3% | US$ 170.094 | US$ 205.969 |
+| January 15, 2027 | 95,6% | US$ 36.064 | US$ 30.912 |
+| January 31, 2027 | 97,3% | US$ 45.316 | US$ 21.523 |
 | February 15, 2027 | 98,9% | US$ 5.364 | US$ 958 |
-| February 28, 2027 | 98,7% | US$ 4.413 | US$ 957 |
-| January 7, 2027 | 3% | US$ 1.611 | US$ 5.899 |
-| January 22, 2027 | 92,6% | US$ 12.110 | US$ 6.482 |
+| February 28, 2027 | 98,8% | US$ 4.413 | US$ 957 |
+| January 7, 2027 | 2,3% | US$ 1.613 | US$ 6.103 |
+| January 22, 2027 | 96,2% | US$ 12.346 | US$ 6.482 |
 
-Las 5 billeteras más grandes ponen el 19,3% del dinero.
+Las 5 billeteras más grandes ponen el 19,5% del dinero.
 Ballenas (US$ 5.000+ en una hora): 4 billeteras, 5 veces.
 
 Apuestas individuales de US$ 1.000 o más:
@@ -209,17 +209,17 @@ US$ 59.092 apostados por 193 billeteras en 1621 apuestas, desde el 18 nov, 03:58
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | Alberto Núñez Feijóo | 100% | US$ 10.836 | US$ 2.110 |
-| Pedro Sánchez | 1,2% | US$ 687 | US$ 2.546 |
-| Óscar Puente | 0,1% | US$ 939 | US$ 2.239 |
-| Yolanda Díaz | 0,1% | US$ 935 | US$ 2.182 |
-| Miguel Tellado | 0,1% | US$ 389 | US$ 2.602 |
-| Salvador Illa | 0,1% | US$ 805 | US$ 2.166 |
-| Ernest Urtasun | 0,1% | US$ 549 | US$ 2.263 |
-| Ester Muñoz | 0,1% | US$ 47 | US$ 2.746 |
-| María Jesús Montero | 0,1% | US$ 55 | US$ 2.544 |
-| Aitor Esteban | 0,1% | US$ 0 | US$ 2.591 |
-| Borja Sémper | 0,1% | US$ 52 | US$ 2.350 |
-| Juanma Moreno | 0,1% | US$ 0 | US$ 2.370 |
+| Pedro Sánchez | 0% | US$ 687 | US$ 2.546 |
+| Óscar Puente | 0% | US$ 939 | US$ 2.239 |
+| Yolanda Díaz | 0% | US$ 935 | US$ 2.182 |
+| Miguel Tellado | 0% | US$ 389 | US$ 2.602 |
+| Salvador Illa | 0% | US$ 805 | US$ 2.166 |
+| Ernest Urtasun | 0% | US$ 549 | US$ 2.263 |
+| Ester Muñoz | 0% | US$ 47 | US$ 2.746 |
+| María Jesús Montero | 0% | US$ 55 | US$ 2.544 |
+| Aitor Esteban | 0% | US$ 0 | US$ 2.591 |
+| Borja Sémper | 0% | US$ 52 | US$ 2.350 |
+| Juanma Moreno | 0% | US$ 0 | US$ 2.370 |
 | …y otros 8 resultados | | | |
 
 Las 5 billeteras más grandes ponen el 56,8% del dinero.
