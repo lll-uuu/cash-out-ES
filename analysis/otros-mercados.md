@@ -1,17 +1,17 @@
 # Cash Out · España: otros mercados
 
-Actualizado el 1 ene, 01:19 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
+Actualizado el 1 ene, 09:07 (hora de Madrid). La imagen marmolada sigue el mercado de quién gana más escaños; aquí se analizan los mercados de Polymarket que apuestan específicamente sobre la fuerza de la extrema derecha. Ninguna dirección de billetera aparece aquí, y los grupos de menos de 3 billeteras se omiten.
 
 **Apuestas «ultra»** = apuestas a que PP y Vox suman mayoría absoluta, a que suman el 50% de los votos, a que Vox supera el 20% de los votos, a que Vox saca 66 escaños o más, a que Vox gana alguna circunscripción, o a que Santiago Abascal será presidente del Gobierno o recibirá el primer encargo para formarlo.
 
 ## Next Prime Minister of Spain?
 
-US$ 4.842.496 apostados por 5425 billeteras en 35332 apuestas, desde el 26 jun, 23:15.
+US$ 4.883.119 apostados por 5426 billeteras en 35377 apuestas, desde el 26 jun, 23:15.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
-| Alberto Núñez Feijóo | 99% | US$ 1.280.949 | US$ 792.114 |
-| Pedro Sánchez | 0,3% | US$ 745.989 | US$ 924.444 |
+| Alberto Núñez Feijóo | 99,4% | US$ 1.311.942 | US$ 799.958 |
+| Pedro Sánchez | 0,2% | US$ 745.997 | US$ 926.222 |
 | Santiago Abascal (ultra) | 0,1% | US$ 54.884 | US$ 479.766 |
 | Carlos Cuerpo | 0,1% | US$ 23.429 | US$ 262.566 |
 | Isabel Díaz Ayuso | 0,1% | US$ 15.433 | US$ 123.182 |
@@ -24,8 +24,8 @@ US$ 4.842.496 apostados por 5425 billeteras en 35332 apuestas, desde el 26 jun, 
 | Borja Sémper | 0,1% | US$ 29 | US$ 9.490 |
 | …y otros 9 resultados | | | |
 
-Las 5 billeteras más grandes ponen el 16,9% del dinero.
-Ballenas (US$ 5.000+ en una hora): 56 billeteras, 131 veces.
+Las 5 billeteras más grandes ponen el 16,8% del dinero.
+Ballenas (US$ 5.000+ en una hora): 56 billeteras, 133 veces.
 
 Apuestas individuales de US$ 1.000 o más:
 
@@ -42,18 +42,18 @@ Apuestas individuales de US$ 1.000 o más:
 
 ## Pedro Sánchez out as PM of Spain by...?
 
-US$ 751.075 apostados por 2618 billeteras en 11609 apuestas, desde el 3 dic, 03:05.
+US$ 751.471 apostados por 2621 billeteras en 11618 apuestas, desde el 3 dic, 03:05.
 
 | Resultado | Probabilidad ahora | A favor | En contra |
 |---|---:|---:|---:|
 | June 30, 2026 | 0% | US$ 48.056 | US$ 130.834 |
 | December 31, 2026 | 0,1% | US$ 172.820 | US$ 215.368 |
-| January 15, 2027 | 97,5% | US$ 45.368 | US$ 32.005 |
-| January 31, 2027 | 99,3% | US$ 46.407 | US$ 21.564 |
+| January 15, 2027 | 97,4% | US$ 45.375 | US$ 32.374 |
+| January 31, 2027 | 99,4% | US$ 46.417 | US$ 21.564 |
 | February 15, 2027 | 99% | US$ 5.369 | US$ 958 |
 | February 28, 2027 | 98,7% | US$ 4.413 | US$ 957 |
-| January 7, 2027 | 0,9% | US$ 1.613 | US$ 6.224 |
-| January 22, 2027 | 98,8% | US$ 12.523 | US$ 6.596 |
+| January 7, 2027 | 1% | US$ 1.613 | US$ 6.234 |
+| January 22, 2027 | 98,3% | US$ 12.523 | US$ 6.596 |
 
 Las 5 billeteras más grandes ponen el 21,4% del dinero.
 Ballenas (US$ 5.000+ en una hora): 4 billeteras, 6 veces.
